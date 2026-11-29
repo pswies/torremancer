@@ -1,0 +1,21 @@
+{
+  "request": "GET /?page=rss&q=sintel&c=0_0&f=0",
+  "rows": 1,
+  "dropped": 0,
+  "skipped": 0,
+  "filtered": 0,
+  "results": [
+    {
+      "title": "[Devil-fansub] Sintel 2010[BluRay][B8D00F91]",
+      "infohash": "d8ffc008b02c79e68510afaa851838b604d7ba70",
+      "magnet": "magnet:?xt=urn:btih:d8ffc008b02c79e68510afaa851838b604d7ba70&dn=%5BDevil-fansub%5D+Sintel+2010%5BBluRay%5D%5BB8D00F91%5D",
+      "torrent_url": "https://nyaa.si/download/567811.torrent",
+      "details_url": "https://nyaa.si/view/567811",
+      "size": 548929536,
+      "seeders": 0,
+      "leechers": 1,
+      "published": "2014-06-24T15:15:00Z",
+      "category": "anime"
+    }
+  ]
+}

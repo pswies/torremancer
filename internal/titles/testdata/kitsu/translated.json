@@ -1,0 +1,22 @@
+{
+ "data": [
+  {
+   "id": "3398",
+   "type": "anime",
+   "attributes": {
+    "titles": {
+     "en": "The Spider and the Tulip",
+     "en_jp": "Kumo to Tulip",
+     "en_us": "The Spider and the Tulip",
+     "ja_jp": "くもとちゅうりっぷ"
+    },
+    "canonicalTitle": "Kumo to Tulip",
+    "abbreviatedTitles": [
+     "Kumo to Chuurippu"
+    ],
+    "startDate": "1943-04-15",
+    "subtype": "movie"
+   }
+  }
+ ]
+}

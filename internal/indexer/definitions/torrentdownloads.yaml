@@ -1,0 +1,23 @@
+id: torrentdownloads
+name: Torrent Downloads
+kind: html
+categories: [movies, tv, music, games, software, anime, books, other]
+content: general
+base_urls: [https://www.torrentdownloads.pro, https://www.torrentdownloads.me]
+search:
+  path: /search/
+  query: {search: "{{query}}"}
+results:
+  # Sponsored rows link elsewhere; real results link to /torrent/<id>/<name>.
+  rows: "div.grey_bar3:has(p a[href^='/torrent/'])"
+  fields:
+    title: {from: "p a"}
+    details_url: {from: "p a", attr: href}
+    leechers: {from: "span:nth-of-type(2)", parse: int}
+    seeders: {from: "span:nth-of-type(3)", parse: int}
+    size: {from: "span:nth-of-type(4)", parse: human_size}
+detail:
+  fields:
+    magnet: {from: "a[href^='magnet:']", attr: href}
+    infohash: {from: "div.grey_bar1 p:contains('Infohash:')", regex: "([0-9A-Fa-f]{40})"}
+test: {query: sintel}

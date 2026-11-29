@@ -1,0 +1,22 @@
+# Kitsu is an anime catalogue. Anime is released under its English title
+# and its Japanese title written in Latin letters (romaji), so both are
+# titles to search under. Kitsu takes several seconds to answer, longer
+# than a search waits for other titles, so this source is off unless a
+# user definition turns it on.
+id: kitsu
+name: Kitsu
+kind: json
+enabled: false
+order: 50
+base_urls: [https://kitsu.io]
+search:
+  path: /api/edge/anime
+  query: {"page[limit]": "5", "filter[text]": "{{query}}"}
+results:
+  rows: data
+  fields:
+    title: {from: "[attributes.titles.en,attributes.titles.en_jp]"}
+    matched: {from: "[attributes.titles.en,attributes.titles.en_jp,attributes.titles.ja_jp,attributes.canonicalTitle,attributes.abbreviatedTitles]"}
+    year: {from: attributes.startDate}
+    kind: {default: anime}
+test: {query: Kumo to Tulip, expect: The Spider and the Tulip}

@@ -1,0 +1,18 @@
+# Cinemeta is the film and series catalogue of the Stremio media centre,
+# built from IMDb data. Its search ranks the best match first but does not
+# say which title matched, so only the first row counts.
+id: cinemeta-movies
+name: Cinemeta (films)
+kind: json
+order: 20
+base_urls: [https://v3-cinemeta.strem.io]
+search:
+  path: "/catalog/movie/top/search={{query}}.json"
+results:
+  rows: metas
+  fields:
+    title: {from: name}
+    year: {from: releaseInfo}
+    kind: {default: movies}
+    imdb_id: {from: imdb_id}
+test: {query: noc żywych trupów, expect: Night of the Living Dead}

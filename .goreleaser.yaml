@@ -1,0 +1,86 @@
+# Release build: four static binaries (Linux and macOS, amd64 and arm64),
+# one tar.gz archive each, .deb and .rpm packages for Linux, an SPDX SBOM
+# for every archive and package, and a SHA-256 checksum file covering all
+# of them.
+version: 2
+
+project_name: torremancer
+
+builds:
+  - id: torremancer
+    main: ./cmd/torremancer
+    binary: torremancer
+    env:
+      - CGO_ENABLED=0
+    goos: [linux, darwin]
+    goarch: [amd64, arm64]
+    flags:
+      - -trimpath
+    ldflags:
+      - -s -w
+      - -X github.com/pswies/torremancer/internal/version.Version=v{{ .Version }}
+      - -X github.com/pswies/torremancer/internal/version.Commit={{ .ShortCommit }}
+      - -X github.com/pswies/torremancer/internal/version.Date={{ .CommitDate }}
+    # File times come from the commit, so the same commit builds the same bytes.
+    mod_timestamp: "{{ .CommitTimestamp }}"
+
+archives:
+  - id: torremancer
+    ids: [torremancer]
+    formats: [tar.gz]
+    name_template: "{{ .ProjectName }}_{{ .Version }}_{{ .Os }}_{{ .Arch }}"
+    files:
+      - README.md
+      - LICENSE
+
+nfpms:
+  - id: packages
+    ids: [torremancer]
+    package_name: torremancer
+    file_name_template: "{{ .ConventionalFileName }}"
+    vendor: Piotr Święs
+    homepage: https://github.com/pswies/torremancer
+    maintainer: Piotr Święs <10480513+pswies@users.noreply.github.com>
+    license: MIT
+    description: |-
+      Searches torrent sites for films, TV shows and music, picks a good
+      release, downloads it and fetches subtitles. Terminal interface,
+      local HTTP API and MCP server.
+    formats: [deb, rpm]
+    bindir: /usr/bin
+    section: net
+    priority: optional
+    contents:
+      - src: README.md
+        dst: /usr/share/doc/torremancer/README.md
+      # Each format keeps the licence where its own tools look for it.
+      - src: LICENSE
+        dst: /usr/share/doc/torremancer/copyright
+        packager: deb
+      - src: LICENSE
+        dst: /usr/share/licenses/torremancer/LICENSE
+        type: license
+        packager: rpm
+
+# Syft must be on PATH; the release workflow installs it.
+sboms:
+  - id: archives
+    artifacts: archive
+  - id: packages
+    artifacts: package
+
+checksum:
+  name_template: checksums.txt
+  algorithm: sha256
+
+changelog:
+  use: git
+  sort: asc
+  filters:
+    exclude:
+      - '^(docs|test|chore|ci|build|style)(\(.*\))?!?:'
+      - '^Merge '
+
+release:
+  draft: false
+  prerelease: auto

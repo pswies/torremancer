@@ -1,0 +1,69 @@
+{
+  "request": "GET /torrents/?q=ubuntu",
+  "rows": 5,
+  "dropped": 0,
+  "skipped": 0,
+  "filtered": 0,
+  "results": [
+    {
+      "title": "OBS-Studio-33.0.1-Ubuntu-26.04-x86_64",
+      "infohash": "e8cbdb334ffaa758d79ec634797b8c8b160a19d6",
+      "magnet": "magnet:?xt=urn:btih:e8cbdb334ffaa758d79ec634797b8c8b160a19d6&dn=OBS-Studio-33.0.1-Ubuntu-26.04-x86_64",
+      "torrent_url": "http://fixture.test/torrents/e8cbdb334ffaa758d79ec634797b8c8b160a19d6/download/",
+      "details_url": "http://fixture.test/torrents/e8cbdb334ffaa758d79ec634797b8c8b160a19d6/",
+      "size": 541589504,
+      "seeders": 4,
+      "leechers": 0,
+      "published": "2026-10-30T00:00:00Z",
+      "category": "software"
+    },
+    {
+      "title": "ubuntu-26.04-desktop-amd64.iso",
+      "infohash": "dafc8c076ca2f3ed376eeae7c76a0d6be2415c45",
+      "magnet": "magnet:?xt=urn:btih:dafc8c076ca2f3ed376eeae7c76a0d6be2415c45&dn=ubuntu-26.04-desktop-amd64.iso",
+      "torrent_url": "http://fixture.test/torrents/dafc8c076ca2f3ed376eeae7c76a0d6be2415c45/download/",
+      "details_url": "http://fixture.test/torrents/dafc8c076ca2f3ed376eeae7c76a0d6be2415c45/",
+      "size": 6549825126,
+      "seeders": 11,
+      "leechers": 0,
+      "published": "2026-10-25T00:00:00Z",
+      "category": "software"
+    },
+    {
+      "title": "ubuntu-26.04-live-server-amd64.iso",
+      "infohash": "e1fc140a6391357fa1cf08ddb70274f9c05eb88b",
+      "magnet": "magnet:?xt=urn:btih:e1fc140a6391357fa1cf08ddb70274f9c05eb88b&dn=ubuntu-26.04-live-server-amd64.iso",
+      "torrent_url": "http://fixture.test/torrents/e1fc140a6391357fa1cf08ddb70274f9c05eb88b/download/",
+      "details_url": "http://fixture.test/torrents/e1fc140a6391357fa1cf08ddb70274f9c05eb88b/",
+      "size": 2899102925,
+      "seeders": 7,
+      "leechers": 0,
+      "published": "2026-10-25T00:00:00Z",
+      "category": "software"
+    },
+    {
+      "title": "ubuntu-26.04.1-live-server-amd64.iso",
+      "infohash": "e4f19cf636409b72571766c2ae89c98fc21a109d",
+      "magnet": "magnet:?xt=urn:btih:e4f19cf636409b72571766c2ae89c98fc21a109d&dn=ubuntu-26.04.1-live-server-amd64.iso",
+      "torrent_url": "http://fixture.test/torrents/e4f19cf636409b72571766c2ae89c98fc21a109d/download/",
+      "details_url": "http://fixture.test/torrents/e4f19cf636409b72571766c2ae89c98fc21a109d/",
+      "size": 2899102925,
+      "seeders": 8,
+      "leechers": 0,
+      "published": "2026-10-25T00:00:00Z",
+      "category": "software"
+    },
+    {
+      "title": "ubuntu-24.04.5-live-server-amd64.iso",
+      "infohash": "a3b4136a174e30b121a6bb6ab75b577ea7eda5f3",
+      "magnet": "magnet:?xt=urn:btih:a3b4136a174e30b121a6bb6ab75b577ea7eda5f3&dn=ubuntu-24.04.5-live-server-amd64.iso",
+      "torrent_url": "http://fixture.test/torrents/a3b4136a174e30b121a6bb6ab75b577ea7eda5f3/download/",
+      "details_url": "http://fixture.test/torrents/a3b4136a174e30b121a6bb6ab75b577ea7eda5f3/",
+      "size": 4080218931,
+      "seeders": 7,
+      "leechers": 0,
+      "published": "2026-10-25T00:00:00Z",
+      "category": "software"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+ "batchcomplete": true,
+ "continue": {
+  "gsroffset": 5,
+  "continue": "gsroffset||"
+ },
+ "query": {
+  "pages": [
+   {
+    "pageid": 392274,
+    "ns": 0,
+    "title": "Doktor Jekyll i pan Hyde (nowela)",
+    "index": 1,
+    "langlinks": [
+     {
+      "lang": "en",
+      "title": "Strange Case of Dr Jekyll and Mr Hyde"
+     }
+    ]
+   },
+   {
+    "pageid": 1283591,
+    "ns": 0,
+    "title": "Doktor Jekyll i pan Hyde",
+    "index": 5,
+    "langlinks": [
+     {
+      "lang": "en",
+      "title": "Dr. Jekyll and Mr. Hyde (disambiguation)"
+     }
+    ],
+    "redirects": [
+     {
+      "pageid": 2970024,
+      "ns": 0,
+      "title": "Dr. Jekyll and Mr. Hyde"
+     },
+     {
+      "pageid": 3383656,
+      "ns": 0,
+      "title": "Dr Jekyll i pan Hyde"
+     }
+    ]
+   },
+   {
+    "pageid": 1283595,
+    "ns": 0,
+    "title": "Doktor Jekyll i pan Hyde (film 1931)",
+    "index": 3,
+    "langlinks": [
+     {
+      "lang": "en",
+      "title": "Dr. Jekyll and Mr. Hyde (1931 film)"
+     }
+    ],
+    "redirects": [
+     {
+      "pageid": 1789734,
+      "ns": 0,
+      "title": "Doktor Jekyll i Pan Hyde (film 1931)"
+     }
+    ]
+   },
+   {
+    "pageid": 2715789,
+    "ns": 0,
+    "title": "Doktor Jekyll i pan Hyde (film 1941)",
+    "index": 2,
+    "langlinks": [
+     {
+      "lang": "en",
+      "title": "Dr. Jekyll and Mr. Hyde (1941 film)"
+     }
+    ]
+   },
+   {
+    "pageid": 3698971,
+    "ns": 0,
+    "title": "Jekyll & Hyde",
+    "index": 4,
+    "langlinks": [
+     {
+      "lang": "en",
+      "title": "Jekyll & Hyde (musical)"
+     }
+    ],
+    "redirects": [
+     {
+      "pageid": 4696535,
+      "ns": 0,
+      "title": "Jekyll & Hyde (musical)"
+     }
+    ]
+   }
+  ]
+ }
+}

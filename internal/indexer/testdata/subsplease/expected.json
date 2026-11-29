@@ -1,0 +1,108 @@
+{
+  "request": "GET /api/?f=search&s=one+piece&tz=UTC",
+  "rows": 9,
+  "dropped": 0,
+  "skipped": 0,
+  "filtered": 0,
+  "results": [
+    {
+      "title": "[SubsPlease] One Piece - 1180 (480p)",
+      "infohash": "fb20a890abb4fd8b23f96cc3cdf312322f79ba23",
+      "magnet": "magnet:?xt=urn:btih:7MQKREFLWT6YWI7ZNTB434YSGIXXTORD&dn=%5BSubsPlease%5D%20One%20Piece%20-%201180%20%28480p%29%20%5BCCF5F44D%5D.mkv&xl=382937687&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=http%3A%2F%2Ftracker.mywaifu.best%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.tryhackx.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fretracker.hotplug.ru%3A2710%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.beeimg.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ft.overflow.biz%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+      "size": 382937687,
+      "seeders": -1,
+      "leechers": -1,
+      "published": "2026-09-27T16:50:17Z",
+      "category": "anime",
+      "trusted": true
+    },
+    {
+      "title": "[SubsPlease] One Piece - 1180 (720p)",
+      "infohash": "73d3de39c3ab3c5397c4c377f22fba63580eb8a5",
+      "magnet": "magnet:?xt=urn:btih:OPJ54OODVM6FHF6EYN37EL52MNMA5OFF&dn=%5BSubsPlease%5D%20One%20Piece%20-%201180%20%28720p%29%20%5B09481FEB%5D.mkv&xl=735738457&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=http%3A%2F%2Ftracker.mywaifu.best%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.tryhackx.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fretracker.hotplug.ru%3A2710%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.beeimg.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ft.overflow.biz%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+      "size": 735738457,
+      "seeders": -1,
+      "leechers": -1,
+      "published": "2026-09-27T16:50:17Z",
+      "category": "anime",
+      "trusted": true
+    },
+    {
+      "title": "[SubsPlease] One Piece - 1180 (1080p)",
+      "infohash": "186f1df55ce8effe324345400cf2e228b0ae0989",
+      "magnet": "magnet:?xt=urn:btih:DBXR35K45DX74MSDIVAAZ4XCFCYK4CMJ&dn=%5BSubsPlease%5D%20One%20Piece%20-%201180%20%281080p%29%20%5B97492A4D%5D.mkv&xl=1442355518&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=http%3A%2F%2Ftracker.mywaifu.best%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.tryhackx.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fretracker.hotplug.ru%3A2710%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.beeimg.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ft.overflow.biz%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+      "size": 1442355518,
+      "seeders": -1,
+      "leechers": -1,
+      "published": "2026-09-27T16:50:17Z",
+      "category": "anime",
+      "trusted": true
+    },
+    {
+      "title": "[SubsPlease] One Piece - 1179 (480p)",
+      "infohash": "300082b19f8cad1fb7f85e19165c49344f3d5509",
+      "magnet": "magnet:?xt=urn:btih:GAAIFMM7RSWR7N7YLYMRMXCJGRHT2VIJ&dn=%5BSubsPlease%5D%20One%20Piece%20-%201179%20%28480p%29%20%5B104D6A8C%5D.mkv&xl=382451079&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=http%3A%2F%2Ftracker.mywaifu.best%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.tryhackx.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fretracker.hotplug.ru%3A2710%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.beeimg.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ft.overflow.biz%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+      "size": 382451079,
+      "seeders": -1,
+      "leechers": -1,
+      "published": "2026-09-20T16:01:54Z",
+      "category": "anime",
+      "trusted": true
+    },
+    {
+      "title": "[SubsPlease] One Piece - 1179 (720p)",
+      "infohash": "9b2737ca0cff488d36922a0ff37b568dce621f43",
+      "magnet": "magnet:?xt=urn:btih:TMTTPSQM75EI2NUSFIH7G62WRXHGEH2D&dn=%5BSubsPlease%5D%20One%20Piece%20-%201179%20%28720p%29%20%5B904B76E3%5D.mkv&xl=736170943&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=http%3A%2F%2Ftracker.mywaifu.best%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.tryhackx.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fretracker.hotplug.ru%3A2710%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.beeimg.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ft.overflow.biz%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+      "size": 736170943,
+      "seeders": -1,
+      "leechers": -1,
+      "published": "2026-09-20T16:01:54Z",
+      "category": "anime",
+      "trusted": true
+    },
+    {
+      "title": "[SubsPlease] One Piece - 1179 (1080p)",
+      "infohash": "8df9c886d519676165d369206a6eccc7d15bcece",
+      "magnet": "magnet:?xt=urn:btih:RX44RBWVDFTWCZOTNEQGU3WMY7IVXTWO&dn=%5BSubsPlease%5D%20One%20Piece%20-%201179%20%281080p%29%20%5BA02F35FE%5D.mkv&xl=1441870926&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=http%3A%2F%2Ftracker.mywaifu.best%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.tryhackx.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fretracker.hotplug.ru%3A2710%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.beeimg.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ft.overflow.biz%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+      "size": 1441870926,
+      "seeders": -1,
+      "leechers": -1,
+      "published": "2026-09-20T16:01:54Z",
+      "category": "anime",
+      "trusted": true
+    },
+    {
+      "title": "[SubsPlease] One Piece - 1178 (480p)",
+      "infohash": "82ceb4b760cd6c71327a753f6b5f866696dc96a4",
+      "magnet": "magnet:?xt=urn:btih:QLHLJN3AZVWHCMT2OU7WWX4GM2LNZFVE&dn=%5BSubsPlease%5D%20One%20Piece%20-%201178%20%28480p%29%20%5BF135D08D%5D.mkv&xl=382467922&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=http%3A%2F%2Ftracker.mywaifu.best%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.tryhackx.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fretracker.hotplug.ru%3A2710%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.beeimg.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ft.overflow.biz%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+      "size": 382467922,
+      "seeders": -1,
+      "leechers": -1,
+      "published": "2026-09-13T16:22:24Z",
+      "category": "anime",
+      "trusted": true
+    },
+    {
+      "title": "[SubsPlease] One Piece - 1178 (720p)",
+      "infohash": "9e13ba2b975aa5d2602569d98bd119eb603005cc",
+      "magnet": "magnet:?xt=urn:btih:TYJ3UK4XLKS5EYBFNHMYXUIZ5NQDABOM&dn=%5BSubsPlease%5D%20One%20Piece%20-%201178%20%28720p%29%20%5BC4CBED9C%5D.mkv&xl=735961646&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=http%3A%2F%2Ftracker.mywaifu.best%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.tryhackx.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fretracker.hotplug.ru%3A2710%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.beeimg.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ft.overflow.biz%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+      "size": 735961646,
+      "seeders": -1,
+      "leechers": -1,
+      "published": "2026-09-13T16:22:24Z",
+      "category": "anime",
+      "trusted": true
+    },
+    {
+      "title": "[SubsPlease] One Piece - 1178 (1080p)",
+      "infohash": "a2d42a0333cdf1791d7b1675e224706de1d50961",
+      "magnet": "magnet:?xt=urn:btih:ULKCUAZTZXYXSHL3CZ26EJDQNXQ5KCLB&dn=%5BSubsPlease%5D%20One%20Piece%20-%201178%20%281080p%29%20%5B49944784%5D.mkv&xl=1438934885&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=http%3A%2F%2Ftracker.mywaifu.best%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.tryhackx.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fretracker.hotplug.ru%3A2710%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.beeimg.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ft.overflow.biz%3A6969%2Fannounce&tr=wss%3A%2F%2Ftracker.openwebtorrent.com",
+      "size": 1438934885,
+      "seeders": -1,
+      "leechers": -1,
+      "published": "2026-09-13T16:22:24Z",
+      "category": "anime",
+      "trusted": true
+    }
+  ]
+}

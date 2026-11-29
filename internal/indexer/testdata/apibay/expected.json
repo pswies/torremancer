@@ -1,0 +1,80 @@
+{
+  "request": "GET /q.php?cat=0&q=sintel",
+  "rows": 6,
+  "dropped": 0,
+  "skipped": 0,
+  "filtered": 0,
+  "results": [
+    {
+      "title": "Sintel.2010.1080p.WEB.H264-CLASSiCALHD",
+      "infohash": "43f4001de4ab25d521c63684e2b69804193ed9d9",
+      "magnet": "magnet:?xt=urn:btih:43f4001de4ab25d521c63684e2b69804193ed9d9&dn=Sintel.2010.1080p.WEB.H264-CLASSiCALHD",
+      "size": 583689809,
+      "seeders": 22,
+      "leechers": 3,
+      "published": "2025-07-22T19:50:24Z",
+      "category": "movies",
+      "imdb_id": "tt1727587",
+      "trusted": true
+    },
+    {
+      "title": "Sintel.2010.720p.WEB.H264-CLASSiCALHD",
+      "infohash": "150922bce30a1091e347741ebbf96072593a69b4",
+      "magnet": "magnet:?xt=urn:btih:150922bce30a1091e347741ebbf96072593a69b4&dn=Sintel.2010.720p.WEB.H264-CLASSiCALHD",
+      "size": 380905448,
+      "seeders": 5,
+      "leechers": 9,
+      "published": "2025-07-22T19:24:44Z",
+      "category": "movies",
+      "imdb_id": "tt1727587",
+      "trusted": true
+    },
+    {
+      "title": "Sintel.2010.HDRip.XviD.AC3-ViSiON",
+      "infohash": "82a2d7930bbea58d0885d3af816b5e22ae912223",
+      "magnet": "magnet:?xt=urn:btih:82a2d7930bbea58d0885d3af816b5e22ae912223&dn=Sintel.2010.HDRip.XviD.AC3-ViSiON",
+      "size": 308930550,
+      "seeders": 1,
+      "leechers": 0,
+      "published": "2010-10-03T03:57:25Z",
+      "category": "movies",
+      "trusted": true
+    },
+    {
+      "title": "Sintel (2010)DVD5 nl subs NLT-Release",
+      "infohash": "c0da62bdfdb9ea44b2fab15b281e33ff72d4b4e7",
+      "magnet": "magnet:?xt=urn:btih:c0da62bdfdb9ea44b2fab15b281e33ff72d4b4e7&dn=Sintel+%282010%29DVD5+nl+subs+NLT-Release",
+      "size": 785666923,
+      "seeders": 0,
+      "leechers": 0,
+      "published": "2011-12-15T20:23:15Z",
+      "category": "movies",
+      "imdb_id": "tt1727587",
+      "trusted": true
+    },
+    {
+      "title": "Sintel (2010) BRRip 720p x264 -MitZep",
+      "infohash": "afb2c3f4ee0901947219e69997e95cd7280ca2d7",
+      "magnet": "magnet:?xt=urn:btih:afb2c3f4ee0901947219e69997e95cd7280ca2d7&dn=Sintel+%282010%29+BRRip+720p+x264+-MitZep",
+      "size": 122284044,
+      "seeders": 0,
+      "leechers": 1,
+      "published": "2011-03-08T13:45:11Z",
+      "category": "movies",
+      "imdb_id": "tt1727587",
+      "trusted": true
+    },
+    {
+      "title": "Sintel.2010.820p.H264",
+      "infohash": "185c5b406cb2726ac51d03b9006426f07e293452",
+      "magnet": "magnet:?xt=urn:btih:185c5b406cb2726ac51d03b9006426f07e293452&dn=Sintel.2010.820p.H264",
+      "size": 183324203,
+      "seeders": 0,
+      "leechers": 0,
+      "published": "2011-03-21T14:11:21Z",
+      "category": "movies",
+      "imdb_id": "tt1727587",
+      "trusted": true
+    }
+  ]
+}

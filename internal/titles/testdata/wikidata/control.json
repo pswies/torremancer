@@ -1,0 +1,108 @@
+{
+ "searchinfo": {
+  "search": "night of the living dead"
+ },
+ "search": [
+  {
+   "id": "Q623051",
+   "label": "Night of the Living Dead",
+   "description": "1968 American independent zombie horror film by George A. Romero",
+   "match": {
+    "type": "label",
+    "language": "mul",
+    "text": "Night of the Living Dead"
+   }
+  },
+  {
+   "id": "Q545417",
+   "label": "Night of the Living Dead",
+   "description": "1990 film directed by Tom Savini",
+   "match": {
+    "type": "label",
+    "language": "en",
+    "text": "Night of the Living Dead"
+   }
+  },
+  {
+   "id": "Q2652860",
+   "label": "Night of the Living Dead",
+   "description": "American horror film series",
+   "match": {
+    "type": "label",
+    "language": "mul",
+    "text": "Night of the Living Dead"
+   }
+  },
+  {
+   "id": "Q637073",
+   "label": "Night of the Living Dead",
+   "description": "original song written and composed by Glenn Danzig",
+   "match": {
+    "type": "label",
+    "language": "mul",
+    "text": "Night of the Living Dead"
+   }
+  },
+  {
+   "id": "Q6042880",
+   "label": "Night of the Living Dead",
+   "description": "1979 EP by Misfits",
+   "match": {
+    "type": "label",
+    "language": "mul",
+    "text": "Night of the Living Dead"
+   }
+  },
+  {
+   "id": "Q130752671",
+   "label": "Night of the Living Dead",
+   "description": "vocal track by Misfits; 1982 studio re-recording",
+   "match": {
+    "type": "label",
+    "language": "mul",
+    "text": "Night of the Living Dead"
+   }
+  },
+  {
+   "id": "Q130752602",
+   "label": "Night of the Living Dead",
+   "description": "vocal track by The Misfits; 1979 studio recording",
+   "match": {
+    "type": "label",
+    "language": "mul",
+    "text": "Night of the Living Dead"
+   }
+  },
+  {
+   "id": "Q1645934",
+   "label": "Night of the Living Dead 3D",
+   "description": "2006 film by Jeff Broadstreet",
+   "match": {
+    "type": "label",
+    "language": "en",
+    "text": "Night of the Living Dead 3D"
+   }
+  },
+  {
+   "id": "Q114476530",
+   "label": "Night of the Living Dead",
+   "description": "episode of Crossing Jordan (S6 E6)",
+   "match": {
+    "type": "label",
+    "language": "en",
+    "text": "Night of the Living Dead"
+   }
+  },
+  {
+   "id": "Q3876764",
+   "label": "Night of the Living Dead",
+   "description": "1996 live album by Jackyl",
+   "match": {
+    "type": "label",
+    "language": "en",
+    "text": "Night of the Living Dead"
+   }
+  }
+ ],
+ "success": 1
+}

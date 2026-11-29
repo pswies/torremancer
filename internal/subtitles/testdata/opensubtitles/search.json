@@ -1,0 +1,118 @@
+{
+ "total_pages": 1,
+ "total_count": 2,
+ "per_page": 50,
+ "page": 1,
+ "data": [
+  {
+   "id": "8520224",
+   "type": "subtitle",
+   "attributes": {
+    "subtitle_id": "8520224",
+    "language": "fr",
+    "download_count": 147,
+    "new_download_count": 77,
+    "hearing_impaired": false,
+    "hd": false,
+    "fps": 0,
+    "votes": 0,
+    "ratings": 0,
+    "from_trusted": false,
+    "foreign_parts_only": false,
+    "upload_date": "2024-06-26T07:02:57Z",
+    "ai_translated": false,
+    "nb_cd": 1,
+    "slug": "the-beverly-hillbillies-s01e05-welcome-stranger-vo-stfr-en-_track4",
+    "machine_translated": false,
+    "release": "The Beverly Hillbillies S01E05 Welcome, Stranger (VO+STFR&EN)_track4",
+    "comments": "Imported from subscene.com/subtitles/the-beverly-hillbillies-first-season/french/781305",
+    "legacy_subtitle_id": 10626866,
+    "legacy_uploader_id": 10030650,
+    "uploader": {
+     "uploader_id": null,
+     "name": "Anonymous",
+     "rank": "anonymous"
+    },
+    "feature_details": {
+     "feature_id": 805,
+     "feature_type": "Episode",
+     "year": 1962,
+     "title": "Welcome, Stranger",
+     "movie_name": "Les Campagnards de Beverly Hills - S01E05  Bienvenue, \u00e9tranger",
+     "imdb_id": 558705,
+     "tmdb_id": 38366,
+     "season_number": 1,
+     "episode_number": 5,
+     "parent_imdb_id": 55662,
+     "parent_title": "The Beverly Hillbillies",
+     "parent_tmdb_id": 693,
+     "parent_feature_id": 107
+    },
+    "url": "https://staging.opensubtitles.com/fr/subtitles/the-beverly-hillbillies-s01e05-welcome-stranger-vo-stfr-en-_track4",
+    "files": [
+     {
+      "file_id": 9443515,
+      "cd_number": 1,
+      "file_name": "The Beverly Hillbillies S01E05 Welcome_ Stranger (VO+STFR.EN)_track4_fre"
+     }
+    ],
+    "moviehash_match": true
+   }
+  },
+  {
+   "id": "1252961",
+   "type": "subtitle",
+   "attributes": {
+    "subtitle_id": "1252961",
+    "language": "fr",
+    "download_count": 3622,
+    "new_download_count": 131,
+    "hearing_impaired": true,
+    "hd": false,
+    "fps": 0,
+    "votes": 2,
+    "ratings": 10,
+    "from_trusted": false,
+    "foreign_parts_only": false,
+    "upload_date": "2007-03-17T17:09:51Z",
+    "ai_translated": false,
+    "nb_cd": 1,
+    "slug": "3111203-s01e05",
+    "machine_translated": false,
+    "release": "S01E05",
+    "comments": "S01E05",
+    "legacy_subtitle_id": 3111203,
+    "legacy_uploader_id": 143124,
+    "uploader": {
+     "uploader_id": 36406,
+     "name": "deepblue",
+     "rank": "gold member"
+    },
+    "feature_details": {
+     "feature_id": 805,
+     "feature_type": "Episode",
+     "year": 1962,
+     "title": "Welcome, Stranger",
+     "movie_name": "The Beverly Hillbillies - S01E05  Welcome, Stranger",
+     "imdb_id": 558705,
+     "tmdb_id": 38366,
+     "season_number": 1,
+     "episode_number": 5,
+     "parent_imdb_id": 55662,
+     "parent_title": "The Beverly Hillbillies",
+     "parent_tmdb_id": 693,
+     "parent_feature_id": 107
+    },
+    "url": "https://staging.opensubtitles.com/fr/subtitles/3111203-s01e05",
+    "files": [
+     {
+      "file_id": 1348525,
+      "cd_number": 1,
+      "file_name": "The Beverly Hillbillies - s01e05.fr"
+     }
+    ],
+    "moviehash_match": false
+   }
+  }
+ ]
+}

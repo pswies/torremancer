@@ -1,0 +1,33 @@
+# Each language's Wikipedia searches its own articles; an article's link
+# to the English Wikipedia gives the English title. An article may be
+# titled in English even in another language's Wikipedia, so the titles
+# of the redirects to it count as matched titles too. Titles carry a note
+# in brackets when several things share a name, such as
+# "Noc żywych trupów (film 1968)"; the note is removed.
+id: wikipedia
+name: Wikipedia
+kind: json
+order: 40
+base_urls: ["https://{{lang}}.wikipedia.org"]
+skip_languages: [en]
+search:
+  path: /w/api.php
+  query:
+    action: query
+    format: json
+    formatversion: "2"
+    generator: search
+    gsrsearch: "{{query}}"
+    gsrlimit: "5"
+    prop: langlinks|redirects
+    lllang: en
+    rdlimit: max
+    rdnamespace: "0"
+results:
+  rows: query.pages
+  fields:
+    title: {from: langlinks.0.title, regex: '^(.+?)(?: \([^()]*\))?$'}
+    matched: {from: "[title,redirects.#.title]", regex: '^(.+?)(?: \([^()]*\))?$'}
+    # The pages come in no particular order; index is the search rank.
+    rank: {from: index}
+test: {query: Nosferatu – symfonia grozy, language: pl, expect: Nosferatu}

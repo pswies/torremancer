@@ -1,0 +1,19 @@
+id: tokyotosho
+name: Tokyo Toshokan
+kind: rss
+categories: [anime, music, books, tv, adult, other]
+content: general
+base_urls: [https://www.tokyotosho.info, https://tokyo-tosho.net]
+search:
+  path: /rss.php
+  query: {terms: "{{query}}"}
+results:
+  fields:
+    title: {from: title}
+    magnet: {from: description, regex: 'href="(magnet:\?[^"]+)"'}
+    torrent_url: {from: link}
+    details_url: {from: guid}
+    size: {from: description, regex: 'Size:\s*([0-9.,]+\s*[KMGT]?i?B)', parse: human_size}
+    published: {from: pubDate, parse: rfc1123}
+    category: {from: category, map: {"Anime": anime, "Non-English": anime, "Raws": anime, "Batch": anime, "Manga": books, "Music": music, "Music Video": music, "Drama": tv, "Hentai*": adult, "JAV": adult}, default: other}
+test: {query: sintel}

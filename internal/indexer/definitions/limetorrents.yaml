@@ -1,0 +1,22 @@
+id: limetorrents
+name: LimeTorrents
+kind: rss
+categories: [movies, tv, music, games, software, anime, books, other]
+content: general
+base_urls: [https://www.limetorrents.fun, https://www.limetorrents.lol, https://www.limetorrents.info]
+search:
+  path: "/searchrss/{{query}}/"
+results:
+  fields:
+    title: {from: title}
+    # The enclosure points at a torrent cache whose file name is the info-hash.
+    infohash: {from: enclosure, attr: url, regex: '/torrent/([0-9A-Fa-f]{40})\.torrent'}
+    # The title parameter is unescaped and not needed.
+    torrent_url: {from: enclosure, attr: url, regex: '^([^?]+)'}
+    details_url: {from: link}
+    size: {from: size, parse: bytes}
+    seeders: {from: description, regex: 'Seeds:\s*([0-9,]+)', parse: int}
+    leechers: {from: description, regex: 'Leechers\s*([0-9,]+)', parse: int}
+    published: {from: pubDate, parse: rfc1123}
+    category: {from: category, map: {"Movies*": movies, "TV*": tv, "Music*": music, "Games*": games, "Applications*": software, "Anime*": anime, "E-books*": books}, default: other}
+test: {query: big buck bunny}

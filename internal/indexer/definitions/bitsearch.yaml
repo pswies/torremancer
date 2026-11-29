@@ -1,0 +1,20 @@
+id: bitsearch
+name: Bitsearch
+kind: json
+categories: [movies, tv, anime, music, books, software, games, other]
+content: general
+base_urls: [https://bitsearch.eu, https://bitsearch.to]
+search:
+  path: /api/v1/search
+  query: {q: "{{query}}", limit: "{{limit}}"}
+results:
+  rows: results
+  fields:
+    title: {from: title}
+    infohash: {from: infohash}
+    size: {from: size, parse: bytes}
+    seeders: {from: seeders, parse: int}
+    leechers: {from: leechers, parse: int}
+    category: {from: category, map: {"1": other, "2": movies, "3": tv, "4": anime, "5": software, "6": games, "7": music, "8": books, "9": books}, default: other}
+    trusted: {from: verified, in: ["true"]}
+test: {query: sintel}

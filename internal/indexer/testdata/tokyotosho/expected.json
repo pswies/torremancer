@@ -1,0 +1,45 @@
+{
+  "request": "GET /rss.php?terms=sintel",
+  "rows": 3,
+  "dropped": 0,
+  "skipped": 0,
+  "filtered": 0,
+  "results": [
+    {
+      "title": "[Devil-fansub] Sintel 2010[BluRay][B8D00F91].mkv",
+      "infohash": "d8ffc008b02c79e68510afaa851838b604d7ba70",
+      "magnet": "magnet:?xt=urn:btih:3D74ACFQFR46NBIQV6VIKGBYWYCNPOTQ&tr=http://nyaa.tracker.wf:7777/announce&tr=http://open.nyaatorrents.info:6544/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://exodus.desync.com:6969/announce&tr=udp://tracker.torrent.eu.org:451/announce",
+      "torrent_url": "https://nyaa.si/download/567811.torrent",
+      "details_url": "https://www.tokyotosho.info/details.php?id=1917857",
+      "size": 548908564,
+      "seeders": -1,
+      "leechers": -1,
+      "published": "2024-10-14T18:15:02Z",
+      "category": "other"
+    },
+    {
+      "title": "[philosophy-raws][sintel][Hi444PP FLAC][4K].mkv",
+      "infohash": "f069d07365fb38689890f7f0fbaca290a8d0db9f",
+      "magnet": "magnet:?xt=urn:btih:6BU5A43F7M4GRGEQ67YPXLFCSCUNBW47&tr=http://open.nyaatorrents.info:6544/announce&tr=http://tracker.openbittorrent.com:80/announce&tr=http://tracker.publicbt.com:80/announce&tr=udp://tracker.openbittorrent.com:80/announce&tr=http://www.mp4mkv.org:2710/announce&tr=http://tracker.ktxp.com:6868/announce&tr=http://tracker.ktxp.com:7070/announce&tr=http://t2.popgo.org:7456/annonce&tr=http://bt.sc-ol.com:2710/announce&tr=http://share.camoe.cn:8080/announce&tr=http://tracker.prq.to/announce&tr=http://61.154.116.205:8000/announce&tr=http://bt.rghost.net:80/announce&tr=http://bt.edwardk.info:4040/announce&tr=http://208.67.16.113:8000/annonuce&tr=udp://208.67.16.113:8000/annonuce&tr=udp://bt.sc-ol.com:2710/announce&tr=http://tracker.dmhy.org:8000/announce&tr=udp://tracker.dmhy.org:8000/announce&tr=udp://tracker.ktxp.com:6868/announce&tr=udp://tracker.ktxp.com:7070/announce&tr=http://121.14.98.151:9090/announce&tr=http://94.228.192.98/announce",
+      "torrent_url": "http://www.nyaa.se/?page%3Ddownload%26tid%3D463474",
+      "details_url": "https://www.tokyotosho.info/details.php?id=685043",
+      "size": 7505455350,
+      "seeders": -1,
+      "leechers": -1,
+      "published": "2013-08-15T22:15:38Z",
+      "category": "anime"
+    },
+    {
+      "title": "[philosophy-raws][sintel][Hi10P FLAC][2048X872].mkv",
+      "infohash": "42642f88c3eecbe0562a170409ce4a17abd609b7",
+      "magnet": "magnet:?xt=urn:btih:IJSC7CGD53F6AVRKC4CATTSKC6V5MCNX&tr=http://tracker.ktxp.com:6868/announce&tr=http://tracker.ktxp.com:7070/announce&tr=http://bt.sc-ol.com:2710/announce&tr=http://tracker.btcake.com/announce&tr=udp://tracker.openbittorrent.com:80/announce&tr=http://www.mp4mkv.org:2710/announce&tr=http://t2.popgo.org:7456/annonce&tr=http://share.camoe.cn:8080/announce&tr=http://tracker.prq.to/announce&tr=http://61.154.116.205:8000/announce&tr=http://open.nyaatorrents.info:6544/announce&tr=http://www.h33t.com:3310/announce&tr=http://tracker.cpleft.com:2710/announce&tr=http://tracker.torrentbay.to:6969/announce",
+      "torrent_url": "http://bt.ktxp.com/down/1355137322/42642f88c3eecbe0562a170409ce4a17abd609b7.torrent",
+      "details_url": "https://www.tokyotosho.info/details.php?id=599458",
+      "size": 1010009375,
+      "seeders": -1,
+      "leechers": -1,
+      "published": "2012-12-10T12:35:11Z",
+      "category": "anime"
+    }
+  ]
+}

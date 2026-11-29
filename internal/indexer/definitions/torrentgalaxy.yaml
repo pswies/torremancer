@@ -1,0 +1,25 @@
+id: torrentgalaxy
+name: TorrentGalaxy
+kind: html
+categories: [movies, tv, anime, music, books, software, games, adult, other]
+content: general
+base_urls: [https://torrentgalaxy.info, https://torrentgalaxy.online]
+search:
+  path: "/get-posts/keywords:{{query}}/"
+results:
+  rows: "div.tgxtablerow:has(a[href^='magnet:'])"
+  fields:
+    title: {from: "div.textshadow a.txlight", attr: title}
+    details_url: {from: "div.textshadow a.txlight", attr: href}
+    magnet: {from: "a[href^='magnet:']", attr: href}
+    size: {from: "span.badge.badge-secondary", parse: human_size}
+    seeders: {from: "span[title='Seeders/Leechers'] font[color='green'] b", parse: int}
+    leechers: {from: "span[title='Seeders/Leechers'] font[color='#ff0000'] b", parse: int}
+    published: {from: "small.added-date", parse: "layout:02/01/06 15:04"}
+    category:
+      from: "a[href^='/get-posts/category:'] small"
+      map: {movies: movies, documentaries: movies, tv: tv, anime: anime, music: music, books: books, apps: software, games: games, xxx: adult}
+      default: other
+    imdb_id: {from: "a[href^='/imdb-detail/']", attr: href, regex: "(tt[0-9]+)"}
+    trusted: {from: "a.username", attr: title, in: [Trusted Uploader]}
+test: {query: sintel}

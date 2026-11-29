@@ -1,0 +1,18 @@
+# The series half of the Cinemeta catalogue; see cinemeta-movies.yaml.
+id: cinemeta-series
+name: Cinemeta (series)
+kind: json
+order: 21
+base_urls: [https://v3-cinemeta.strem.io]
+search:
+  path: "/catalog/series/top/search={{query}}.json"
+results:
+  rows: metas
+  fields:
+    title: {from: name}
+    # A series that has ended gives a range such as "2017-2021"; the first
+    # year is its start.
+    year: {from: releaseInfo}
+    kind: {default: tv}
+    imdb_id: {from: imdb_id}
+test: {query: El Llanero Solitario, expect: The Lone Ranger}

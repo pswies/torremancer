@@ -1,0 +1,35 @@
+# Wikidata's entity search matches the labels and aliases of one language
+# and says which one matched. The label in English is the title to search
+# under. Wikimedia limits anonymous clients to a few requests per second,
+# so it is asked once per language and never in English, where it would
+# only find the title already typed.
+id: wikidata
+name: Wikidata
+kind: json
+order: 30
+base_urls: [https://www.wikidata.org]
+skip_languages: [en]
+search:
+  path: /w/api.php
+  query:
+    action: wbsearchentities
+    format: json
+    type: item
+    limit: "10"
+    language: "{{lang}}"
+    uselang: en
+    search: "{{query}}"
+results:
+  rows: search
+  fields:
+    title: {from: label}
+    matched: {from: "[match.text,aliases]"}
+    # Descriptions read like "1925 film directed by Harry O. Hoyt" or
+    # "American television series". Items of other kinds, such as
+    # novels or disambiguation pages, get no kind and are dropped.
+    year: {from: description, regex: '^(\d{4})\b'}
+    kind:
+      from: description
+      regex: '(?i)\b(film|television series|tv series|miniseries|web series|sitcom|soap opera|anime|album)\b'
+      map: {film: movies, television series: tv, tv series: tv, miniseries: tv, web series: tv, sitcom: tv, soap opera: tv, anime: anime, album: music}
+test: {query: noc żywych trupów, language: pl, expect: Night of the Living Dead}

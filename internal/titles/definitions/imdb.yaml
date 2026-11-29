@@ -1,0 +1,21 @@
+# IMDb's title suggestions find a film or series by its title in many
+# languages, with or without diacritics, and answer with the English
+# title. The answer does not say which title matched, so only the first
+# row counts.
+id: imdb
+name: IMDb
+kind: json
+order: 10
+base_urls: [https://v3.sg.media-imdb.com]
+search:
+  path: "/suggestion/x/{{query}}.json"
+results:
+  rows: d
+  fields:
+    title: {from: l}
+    year: {from: y}
+    # People have no qid, and games or short videos are not wanted: both
+    # get no kind, which drops the row.
+    kind: {from: qid, map: {movie: movies, tvMovie: movies, tvSeries: tv, tvMiniSeries: tv}}
+    imdb_id: {from: id}
+test: {query: noc żywych trupów, expect: Night of the Living Dead}

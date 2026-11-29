@@ -1,0 +1,25 @@
+{
+ "metas": [
+  {
+   "id": "tt0063350",
+   "imdb_id": "tt0063350",
+   "type": "movie",
+   "name": "Night of the Living Dead",
+   "releaseInfo": "1968"
+  },
+  {
+   "id": "tt0100258",
+   "imdb_id": "tt0100258",
+   "type": "movie",
+   "name": "Night of the Living Dead",
+   "releaseInfo": "1990"
+  },
+  {
+   "id": "tt0489244",
+   "imdb_id": "tt0489244",
+   "type": "movie",
+   "name": "Night of the Living Dead 3D",
+   "releaseInfo": "2006"
+  }
+ ]
+}

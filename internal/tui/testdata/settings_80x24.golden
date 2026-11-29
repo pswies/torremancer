@@ -1,0 +1,24 @@
+ Search: type a title and press Enter                                     [all] 
+┌ ╭ Settings in effect ──────────────────────────────────────────────────────╮─┐
+│›│   Application                                                            │ │
+│ │ ›   version                   v0.4.0                                     │ │
+│ │     commit                    abc1234                                    │ │
+│ │     built                     2026-03-01T12:00:00Z                       │ │
+│ │     Go                        go1.26.0                                   │ │
+│ │     system                    linux/amd64                                │ │
+│ │     running for               8 min                                      │ │
+│ │                                                                          │ │
+│ │   Files                                                                  │ │
+│ │     config file               /home/user/.config/torremancer/config.toml │ │
+│ │     data folder               /home/user/.local/share/torremancer        │ │
+│ │     log file                  /home/user/.local/share/torremancer/torre… │ │
+│ │     state file                /home/user/.local/share/torremancer/state… │ │
+│ │     own indexers              /home/user/.config/torremancer/indexers    │ │
+│ │     own title sources         /home/user/.config/torremancer/titles      │ │
+│ │     download folder           /home/user/Downloads/torremancer           │ │
+│ │     free space there          44.2 GB                                    │ │
+│ │                                                                          │ │
+│ │ ↑/↓ select · the selected line is shown in full · esc or c close         │ │
+└─╰──────────────────────────────────────────────────────────────────────────╯─┘
+ esc close                                                                      
+                                                                                

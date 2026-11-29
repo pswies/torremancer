@@ -1,0 +1,93 @@
+{
+  "request": "GET /search/0/0/000/0/sintel",
+  "rows": 7,
+  "dropped": 0,
+  "skipped": 0,
+  "filtered": 0,
+  "results": [
+    {
+      "title": "Синтел / Sintel (2010) BDRip 720 от SuperMin",
+      "infohash": "17fc406228344b816694a5ab8dd51c5ddc1e1301",
+      "magnet": "magnet:?xt=urn:btih:17fc406228344b816694a5ab8dd51c5ddc1e1301&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce",
+      "torrent_url": "http://d.rutor.info/download/374166",
+      "details_url": "http://fixture.test/torrent/374166/sintel_sintel-2010-bdrip-720-ot-supermin",
+      "size": 815435612,
+      "seeders": 0,
+      "leechers": 1,
+      "published": "2014-08-25T00:00:00Z",
+      "category": "other"
+    },
+    {
+      "title": "Синтел / Sintel (2010) DMRip 1080p от Мифоград | L2",
+      "infohash": "3eb15d947beda9fb23dd1d012c264f3edee48424",
+      "magnet": "magnet:?xt=urn:btih:3eb15d947beda9fb23dd1d012c264f3edee48424&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce",
+      "torrent_url": "http://d.rutor.info/download/247906",
+      "details_url": "http://fixture.test/torrent/247906/sintel_sintel-2010-dmrip-1080p-ot-mifograd-l2",
+      "size": 966147441,
+      "seeders": 0,
+      "leechers": 1,
+      "published": "2013-01-13T00:00:00Z",
+      "category": "other"
+    },
+    {
+      "title": "Синтел / Sintel (2010) DMRip 1080p",
+      "infohash": "61086c0a6122e79b5ea24ab238fe84c9bfdf183e",
+      "magnet": "magnet:?xt=urn:btih:61086c0a6122e79b5ea24ab238fe84c9bfdf183e&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce",
+      "torrent_url": "http://d.rutor.info/download/188586",
+      "details_url": "http://fixture.test/torrent/188586/sintel_sintel-2010-dmrip-1080p",
+      "size": 1073741824,
+      "seeders": 0,
+      "leechers": 1,
+      "published": "2012-04-17T00:00:00Z",
+      "category": "other"
+    },
+    {
+      "title": "Синтел / Sintel (2010) DMRip от HQ-ViDEO",
+      "infohash": "3c154f5bbd6381a6aaa4897cac7e779d1cfbe318",
+      "magnet": "magnet:?xt=urn:btih:3c154f5bbd6381a6aaa4897cac7e779d1cfbe318&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce",
+      "torrent_url": "http://d.rutor.info/download/121476",
+      "details_url": "http://fixture.test/torrent/121476/sintel_sintel-2010-dmrip-ot-hq-video",
+      "size": 385100022,
+      "seeders": 0,
+      "leechers": 1,
+      "published": "2011-06-23T00:00:00Z",
+      "category": "other"
+    },
+    {
+      "title": "Синтел / Sintel (2010) 4K ( Ultra High Definition ) от EbP( HD Club )",
+      "infohash": "c334138ef5bfc2d568ea7324e0e2a3a7ec229bdd",
+      "magnet": "magnet:?xt=urn:btih:c334138ef5bfc2d568ea7324e0e2a3a7ec229bdd&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce",
+      "torrent_url": "http://d.rutor.info/download/111413",
+      "details_url": "http://fixture.test/torrent/111413/sintel_sintel-2010-4k-ultra-high-definition-ot-ebp-hd-club-",
+      "size": 5486820721,
+      "seeders": 0,
+      "leechers": 1,
+      "published": "2011-05-05T00:00:00Z",
+      "category": "other"
+    },
+    {
+      "title": "Синтэль / Синтел / Sintel (2010) HDRip-AVC",
+      "infohash": "4c7b74540f00e3781bedb64c5680ae3427a3f61e",
+      "magnet": "magnet:?xt=urn:btih:4c7b74540f00e3781bedb64c5680ae3427a3f61e&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce",
+      "torrent_url": "http://d.rutor.info/download/102556",
+      "details_url": "http://fixture.test/torrent/102556/sintjel_sintel_sintel-2010-hdrip-avc",
+      "size": 157999432,
+      "seeders": 0,
+      "leechers": 1,
+      "published": "2011-03-25T00:00:00Z",
+      "category": "other"
+    },
+    {
+      "title": "Синтел / Sintel (2010) HDRip",
+      "infohash": "e0e60e8e5b3fb96e4389f95a56d62d6637a15453",
+      "magnet": "magnet:?xt=urn:btih:e0e60e8e5b3fb96e4389f95a56d62d6637a15453&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce",
+      "torrent_url": "http://d.rutor.info/download/102109",
+      "details_url": "http://fixture.test/torrent/102109/sintel_sintel-2010-hdrip",
+      "size": 240144876,
+      "seeders": 0,
+      "leechers": 1,
+      "published": "2011-03-22T00:00:00Z",
+      "category": "other"
+    }
+  ]
+}

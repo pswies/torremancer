@@ -1,0 +1,27 @@
+id: knaben
+name: Knaben
+kind: json
+categories: [movies, tv, anime, music, books, software, games, other]
+content: general
+base_urls: [https://api.knaben.org]
+search:
+  method: POST
+  path: /v1
+  body: '{"search_type": "100%", "search_field": "title", "query": "{{query}}", "order_by": "seeders", "order_direction": "desc", "size": {{limit}}, "hide_unsafe": true, "hide_xxx": true}'
+results:
+  rows: hits
+  fields:
+    title: {from: title}
+    infohash: {from: hash}
+    magnet: {from: magnetUrl}
+    torrent_url: {from: link}
+    details_url: {from: details}
+    size: {from: bytes, parse: bytes}
+    seeders: {from: seeders, parse: int}
+    leechers: {from: peers, parse: int}
+    published: {from: date, parse: rfc3339}
+    category:
+      from: category
+      map: {"Movies*": movies, "TV*": tv, "Anime*": anime, "Audio*": music, "Music*": music, "Books*": books, "Ebooks*": books, "PC*": software, "Software*": software, "Games*": games, "Console*": games, "XXX*": adult, "Other*": other}
+      default: other
+test: {query: sintel}

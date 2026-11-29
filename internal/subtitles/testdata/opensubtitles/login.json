@@ -1,0 +1,13 @@
+{
+ "user": {
+  "allowed_downloads": 100,
+  "allowed_translations": 5,
+  "level": "Sub leecher",
+  "user_id": 66,
+  "ext_installed": false,
+  "vip": false
+ },
+ "base_url": "api.opensubtitles.com",
+ "token": "test-login-token",
+ "status": 200
+}

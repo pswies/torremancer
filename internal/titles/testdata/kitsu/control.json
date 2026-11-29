@@ -1,0 +1,86 @@
+{
+ "data": [
+  {
+   "id": "1956",
+   "type": "anime",
+   "attributes": {
+    "titles": {
+     "en": "The Skull Man",
+     "en_jp": "Skull Man",
+     "en_us": "The Skull Man",
+     "ja_jp": "スカルマン SKULL MAN"
+    },
+    "canonicalTitle": "Skull Man",
+    "abbreviatedTitles": [
+     "The Skullman"
+    ],
+    "startDate": "2007-04-29",
+    "subtype": "TV"
+   }
+  },
+  {
+   "id": "49607",
+   "type": "anime",
+   "attributes": {
+    "titles": {
+     "en": "I Want to Love You Till Your Dying Day",
+     "en_jp": "Kimi ga Shinu made Koi wo Shitai",
+     "ja_jp": "きみが死ぬまで恋をしたい"
+    },
+    "canonicalTitle": "Kimi ga Shinu made Koi wo Shitai",
+    "abbreviatedTitles": [],
+    "startDate": "2026-07-07",
+    "subtype": "TV"
+   }
+  },
+  {
+   "id": "49058",
+   "type": "anime",
+   "attributes": {
+    "titles": {
+     "en_jp": "Tasokare Hotel",
+     "ja_jp": "誰ソ彼ホテル"
+    },
+    "canonicalTitle": "Tasokare Hotel",
+    "abbreviatedTitles": [],
+    "startDate": "2025-01-03",
+    "subtype": "TV"
+   }
+  },
+  {
+   "id": "3825",
+   "type": "anime",
+   "attributes": {
+    "titles": {
+     "en_jp": "Tezuka Osamu no Don Dracula",
+     "ja_jp": "手塚治虫のドン・ドラキュラ"
+    },
+    "canonicalTitle": "Tezuka Osamu no Don Dracula",
+    "abbreviatedTitles": [
+     "Don Dracula"
+    ],
+    "startDate": "1982-04-05",
+    "subtype": "TV"
+   }
+  },
+  {
+   "id": "5132",
+   "type": "anime",
+   "attributes": {
+    "titles": {
+     "en": "A Rule Of Dreams",
+     "en_jp": "Yoru no Okite",
+     "en_us": "A Rule Of Dreams",
+     "ja_jp": "夜の掟"
+    },
+    "canonicalTitle": "Yoru no Okite",
+    "abbreviatedTitles": [
+     "Rules of the Night",
+     "The Rules of Dreams"
+    ],
+    "startDate": "1995-01-01",
+    "subtype": "movie"
+   }
+  }
+ ]
+}

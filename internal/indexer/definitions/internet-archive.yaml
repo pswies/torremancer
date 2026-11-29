@@ -1,0 +1,25 @@
+id: internet-archive
+name: Internet Archive
+kind: json
+categories: [movies, music, books, software, other]
+content: open
+base_urls: [https://archive.org]
+search:
+  path: /advancedsearch.php
+  query:
+    q: "title:({{query}}) AND -mediatype:(collection OR account OR web)"
+    "fl[]": "identifier,title,item_size,publicdate,mediatype"
+    "sort[]": "downloads desc"
+    rows: "{{limit}}"
+    output: json
+results:
+  rows: response.docs
+  fields:
+    title: {from: title}
+    id: {from: identifier}
+    torrent_url: {template: "https://archive.org/download/{{id}}/{{id}}_archive.torrent"}
+    details_url: {template: "https://archive.org/details/{{id}}"}
+    size: {from: item_size, parse: bytes}
+    published: {from: publicdate, parse: rfc3339}
+    category: {from: mediatype, map: {movies: movies, audio: music, etree: music, texts: books, software: software}, default: other}
+test: {query: sintel}

@@ -1,0 +1,21 @@
+id: academictorrents
+name: Academic Torrents
+kind: rss
+categories: [books, other]
+content: open
+base_urls: [https://academictorrents.com]
+search:
+  # The site asks automated clients to search this daily-cached export
+  # instead of its pages; it holds every public torrent.
+  path: /database.xml
+  client_filter: true
+results:
+  fields:
+    title: {from: title}
+    infohash: {from: infohash}
+    torrent_url: {template: "https://academictorrents.com/download/{{hash}}.torrent"}
+    hash: {from: infohash}
+    details_url: {from: link}
+    size: {from: size, parse: bytes}
+    category: {from: category, map: {"Paper": books, "Course": other, "Dataset": other}, default: other}
+test: {query: mnist}

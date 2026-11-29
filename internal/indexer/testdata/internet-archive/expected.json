@@ -1,0 +1,79 @@
+{
+  "request": "GET /advancedsearch.php?fl%5B%5D=identifier%2Ctitle%2Citem_size%2Cpublicdate%2Cmediatype&output=json&q=title%3A%28sintel%29+AND+-mediatype%3A%28collection+OR+account+OR+web%29&rows=50&sort%5B%5D=downloads+desc",
+  "rows": 7,
+  "dropped": 0,
+  "skipped": 0,
+  "filtered": 0,
+  "results": [
+    {
+      "title": "Sintel",
+      "torrent_url": "https://archive.org/download/Sintel/Sintel_archive.torrent",
+      "details_url": "https://archive.org/details/Sintel",
+      "size": 1808654383,
+      "seeders": -1,
+      "leechers": -1,
+      "published": "2010-10-01T00:00:24Z",
+      "category": "movies"
+    },
+    {
+      "title": "Sintel - Third Open Movie by Blender Foundation",
+      "torrent_url": "https://archive.org/download/Sintel-ThirdOpenMovieByBlenderFoundation/Sintel-ThirdOpenMovieByBlenderFoundation_archive.torrent",
+      "details_url": "https://archive.org/details/Sintel-ThirdOpenMovieByBlenderFoundation",
+      "size": 129891343,
+      "seeders": -1,
+      "leechers": -1,
+      "published": "2011-04-19T05:59:01Z",
+      "category": "movies"
+    },
+    {
+      "title": "Sintel Open Movie By Blender",
+      "torrent_url": "https://archive.org/download/sintel-open-movie-by-blender/sintel-open-movie-by-blender_archive.torrent",
+      "details_url": "https://archive.org/details/sintel-open-movie-by-blender",
+      "size": 690522783,
+      "seeders": -1,
+      "leechers": -1,
+      "published": "2024-05-07T06:31:03Z",
+      "category": "movies"
+    },
+    {
+      "title": "Sintel: Original Film Score",
+      "torrent_url": "https://archive.org/download/Sintel_Original_Film_Score-9838/Sintel_Original_Film_Score-9838_archive.torrent",
+      "details_url": "https://archive.org/details/Sintel_Original_Film_Score-9838",
+      "size": 24736124,
+      "seeders": -1,
+      "leechers": -1,
+      "published": "2011-09-27T23:02:31Z",
+      "category": "music"
+    },
+    {
+      "title": "Sintel. 2010.1080p",
+      "torrent_url": "https://archive.org/download/sintel.-2010.1080p/sintel.-2010.1080p_archive.torrent",
+      "details_url": "https://archive.org/details/sintel.-2010.1080p",
+      "size": 1265786839,
+      "seeders": -1,
+      "leechers": -1,
+      "published": "2020-05-22T09:16:04Z",
+      "category": "movies"
+    },
+    {
+      "title": "Sintel",
+      "torrent_url": "https://archive.org/download/img-0190_202101/img-0190_202101_archive.torrent",
+      "details_url": "https://archive.org/details/img-0190_202101",
+      "size": 226450109,
+      "seeders": -1,
+      "leechers": -1,
+      "published": "2021-01-11T15:25:03Z",
+      "category": "other"
+    },
+    {
+      "title": "Sintel for Hypseus Singe",
+      "torrent_url": "https://archive.org/download/sintel-for-hypseus-singe/sintel-for-hypseus-singe_archive.torrent",
+      "details_url": "https://archive.org/details/sintel-for-hypseus-singe",
+      "size": 476312493,
+      "seeders": -1,
+      "leechers": -1,
+      "published": "2024-04-30T21:24:42Z",
+      "category": "software"
+    }
+  ]
+}

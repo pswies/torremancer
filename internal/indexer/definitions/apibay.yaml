@@ -1,0 +1,23 @@
+id: apibay
+name: The Pirate Bay
+kind: json
+categories: [movies, tv, music, books, software, games, other]
+content: general
+base_urls: [https://apibay.org]
+search:
+  path: /q.php
+  query: {q: "{{query}}", cat: "0"}
+results:
+  rows: "@this"
+  skip_if: {field: infohash, equals: "0000000000000000000000000000000000000000"}
+  fields:
+    title: {from: name}
+    infohash: {from: info_hash}
+    size: {from: size, parse: bytes}
+    seeders: {from: seeders, parse: int}
+    leechers: {from: leechers, parse: int}
+    published: {from: added, parse: unix}
+    category: {from: category, map: {"1*": music, "205": tv, "208": tv, "212": tv, "2*": movies, "3*": software, "4*": games, "5*": adult, "601": books}, default: other}
+    imdb_id: {from: imdb}
+    trusted: {from: status, in: [vip, trusted]}
+test: {query: sintel}

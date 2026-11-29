@@ -1,0 +1,26 @@
+{
+ "shows": [
+  {
+   "id": "1WLU6zJky4nlJQa5oojv5R",
+   "name": "Pioneer One",
+   "nbSeasons": 1,
+   "seasons": [
+    1
+   ],
+   "tvDbId": 100001,
+   "tmdbId": 100002,
+   "slug": "pioneer-one"
+  },
+  {
+   "id": "0QAbtB5xsbRLq53fZWUtWf",
+   "name": "Pioneer One Extras",
+   "nbSeasons": 1,
+   "seasons": [
+    1
+   ],
+   "tvDbId": null,
+   "tmdbId": 100003,
+   "slug": "pioneer-one-extras"
+  }
+ ]
+}

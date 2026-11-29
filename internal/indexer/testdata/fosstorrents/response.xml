@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+    <channel>
+        <title>FOSS Torrents - RSS Feed for Torrent Files </title>
+        <atom:link href="https://fosstorrents.com/feed/torrents.xml" rel="self" type="application/rss+xml"/>
+        <link>https://fosstorrents.com/feed/torrents.xml</link>
+        <description>This RSS Feed is designed be imported into qBittorrent and similar software that support RSS Feeds. This will allow your software to automatically fetch new torrents and remove old ones. Perfect for those Super Seeders out there.</description>
+        <language>en-CA</language>
+        <copyright>(c) 2026 FOSS Torrents </copyright>
+        <pubDate>Sat, 21 Nov 2026 08:16:19 -0400</pubDate>
+        <lastBuildDate>Sat, 21 Nov 2026 08:16:19 -0400</lastBuildDate>
+        <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+        <ttl>30</ttl>
+        <item>
+            <title>0 A.D. 0.28.0 - Windows (x86_64)</title>
+            <description>Torrent for 0ad - Windows (x86_64)</description>
+            <link>https://fosstorrents.com/direct-files/0ad-0.28.0-win32.exe.torrent</link>
+            <guid isPermaLink="false">f279221e11f0bb27e87dddecc18a5303f920b0a4b19ff5aae0be1b2bf0409d7b</guid>
+            <pubDate>Wed, 11 Mar 2026 08:16:20 -0300</pubDate>
+        </item>
+<item>
+            <title>0 A.D. 0.28.0 - macOS (aarch64)</title>
+            <description>Torrent for 0ad - macOS (aarch64)</description>
+            <link>https://fosstorrents.com/direct-files/0ad-0.28.0-macos-aarch64.dmg.torrent</link>
+            <guid isPermaLink="false">fa375a9c7737cef3145285ac00bc5f60f4006e25a97ee4a94f991a8153ef22b9</guid>
+            <pubDate>Wed, 11 Mar 2026 08:16:20 -0300</pubDate>
+        </item>
+<item>
+            <title>0 A.D. 0.28.0 - macOS (amd64)</title>
+            <description>Torrent for 0ad - macOS (amd64)</description>
+            <link>https://fosstorrents.com/direct-files/0ad-0.28.0-macos-x86_64.dmg.torrent</link>
+            <guid isPermaLink="false">e2847fe3b5311bc8888cf2b9ff47c64e0726c654deb067279a41912254f86e1a</guid>
+            <pubDate>Wed, 11 Mar 2026 08:16:20 -0300</pubDate>
+        </item>
+<item>
+            <title>Debian 13.7.0 - Netinst (amd64)</title>
+            <description>Torrent for debian - Netinst (amd64)</description>
+            <link>https://fosstorrents.com/direct-files/debian-13.7.0-amd64-netinst.iso.torrent</link>
+            <guid isPermaLink="false">690700ed8de8d0987fcf8c136507471b1588b996696ca34f9cf972ee09b849e0</guid>
+            <pubDate>Sun, 13 Sep 2026 08:16:21 -0300</pubDate>
+        </item>
+<item>
+            <title>Debian 13.7.0 - Edu - Netinst (amd64)</title>
+            <description>Torrent for debian - Edu - Netinst (amd64)</description>
+            <link>https://fosstorrents.com/direct-files/debian-edu-13.7.0-amd64-netinst.iso.torrent</link>
+            <guid isPermaLink="false">32e57ea7af3acf887784db9565ef74fd6ccc2257fa4c683621a6c29d249547cc</guid>
+            <pubDate>Sun, 13 Sep 2026 08:16:21 -0300</pubDate>
+        </item>
+<item>
+            <title>Debian 13.7.0 - Mac - Netinst (amd64)</title>
+            <description>Torrent for debian - Mac - Netinst (amd64)</description>
+            <link>https://fosstorrents.com/direct-files/debian-mac-13.7.0-amd64-netinst.iso.torrent</link>
+            <guid isPermaLink="false">f606983854bbe98d0525658e8acddc6f138d022513995eb94e1a540bf186a9f7</guid>
+            <pubDate>Sun, 13 Sep 2026 08:16:21 -0300</pubDate>
+        </item>
+<item>
+            <title>Debian 13.7.0 - DVD 1 (amd64)</title>
+            <description>Torrent for debian - DVD 1 (amd64)</description>
+            <link>https://fosstorrents.com/direct-files/debian-13.7.0-amd64-DVD-1.iso.torrent</link>
+            <guid isPermaLink="false">6555ef364bebe2b090b72579815030c9cafeb5f64a653471a4773349d6201c78</guid>
+            <pubDate>Sun, 13 Sep 2026 08:16:21 -0300</pubDate>
+        </item>
+<item>
+            <title>Ubuntu 26.10 - Desktop (amd64)</title>
+            <description>Torrent for ubuntu - Desktop (amd64)</description>
+            <link>https://fosstorrents.com/direct-files/ubuntu-26.10-desktop-amd64.iso.torrent</link>
+            <guid isPermaLink="false">af47555381d8c51c4835cbd82f9b893a83c92bc60ae40618587fc12513735397</guid>
+            <pubDate>Mon, 19 Oct 2026 08:16:27 -0300</pubDate>
+        </item>
+<item>
+            <title>Ubuntu 26.10 - Server (Live) (amd64)</title>
+            <description>Torrent for ubuntu - Server (Live) (amd64)</description>
+            <link>https://fosstorrents.com/direct-files/ubuntu-26.10-live-server-amd64.iso.torrent</link>
+            <guid isPermaLink="false">75189b632e98985504c65079f49dd0ff816dd1eb6a4b6273a9794c5078413a76</guid>
+            <pubDate>Mon, 19 Oct 2026 08:16:27 -0300</pubDate>
+        </item>
+    </channel>
+</rss>

@@ -1,0 +1,19 @@
+id: torrents-csv
+name: Torrents-CSV
+kind: json
+categories: [other]
+content: general
+base_urls: [https://torrents-csv.com]
+search:
+  path: /service/search
+  query: {q: "{{query}}", size: "{{limit}}"}
+results:
+  rows: torrents
+  fields:
+    title: {from: name}
+    infohash: {from: infohash}
+    size: {from: size_bytes, parse: bytes}
+    seeders: {from: seeders, parse: int}
+    leechers: {from: leechers, parse: int}
+    published: {from: created_unix, parse: unix}
+test: {query: sintel}

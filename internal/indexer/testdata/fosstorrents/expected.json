@@ -1,0 +1,45 @@
+{
+  "request": "GET /feed/torrents.xml",
+  "rows": 9,
+  "dropped": 0,
+  "skipped": 0,
+  "filtered": 5,
+  "results": [
+    {
+      "title": "Debian 13.7.0 - Netinst (amd64)",
+      "torrent_url": "https://fosstorrents.com/direct-files/debian-13.7.0-amd64-netinst.iso.torrent",
+      "size": 0,
+      "seeders": -1,
+      "leechers": -1,
+      "published": "2026-09-13T11:16:21Z",
+      "category": "software"
+    },
+    {
+      "title": "Debian 13.7.0 - Edu - Netinst (amd64)",
+      "torrent_url": "https://fosstorrents.com/direct-files/debian-edu-13.7.0-amd64-netinst.iso.torrent",
+      "size": 0,
+      "seeders": -1,
+      "leechers": -1,
+      "published": "2026-09-13T11:16:21Z",
+      "category": "software"
+    },
+    {
+      "title": "Debian 13.7.0 - Mac - Netinst (amd64)",
+      "torrent_url": "https://fosstorrents.com/direct-files/debian-mac-13.7.0-amd64-netinst.iso.torrent",
+      "size": 0,
+      "seeders": -1,
+      "leechers": -1,
+      "published": "2026-09-13T11:16:21Z",
+      "category": "software"
+    },
+    {
+      "title": "Debian 13.7.0 - DVD 1 (amd64)",
+      "torrent_url": "https://fosstorrents.com/direct-files/debian-13.7.0-amd64-DVD-1.iso.torrent",
+      "size": 0,
+      "seeders": -1,
+      "leechers": -1,
+      "published": "2026-09-13T11:16:21Z",
+      "category": "software"
+    }
+  ]
+}

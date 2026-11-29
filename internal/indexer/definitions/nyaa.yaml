@@ -1,0 +1,22 @@
+id: nyaa
+name: Nyaa
+kind: rss
+categories: [anime, music, books, tv, software, games, other]
+content: general
+base_urls: [https://nyaa.si]
+search:
+  path: "/?page=rss&q={{query}}&c=0_0&f=0"
+results:
+  fields:
+    title: {from: title}
+    infohash: {from: "nyaa:infoHash"}
+    torrent_url: {from: link}
+    details_url: {from: guid}
+    size: {from: "nyaa:size", parse: human_size}
+    seeders: {from: "nyaa:seeders", parse: int}
+    leechers: {from: "nyaa:leechers", parse: int}
+    published: {from: pubDate, parse: rfc1123}
+    # 1 anime, 2 audio, 3 literature, 4 live action, 5 pictures, 6_1 applications, 6_2 games.
+    category: {from: "nyaa:categoryId", map: {"1_*": anime, "2_*": music, "3_*": books, "4_*": tv, "6_1": software, "6_2": games}, default: other}
+    trusted: {from: "nyaa:trusted", in: ["yes"]}
+test: {query: sintel}

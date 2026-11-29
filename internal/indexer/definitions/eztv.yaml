@@ -1,0 +1,22 @@
+id: eztv
+name: EZTV
+kind: json
+categories: [tv]
+content: general
+base_urls: [https://eztvx.to, https://eztv.wf, https://eztv.tf, https://eztv.yt, https://eztv1.xyz]
+search:
+  path: /api/get-torrents
+  query: {imdb_id: "{{imdb_num}}", limit: "{{limit}}"}
+  requires: imdb_id
+results:
+  rows: torrents
+  fields:
+    title: {from: title}
+    infohash: {from: hash}
+    magnet: {from: magnet_url}
+    size: {from: size_bytes, parse: bytes}
+    seeders: {from: seeds, parse: int}
+    leechers: {from: peers, parse: int}
+    published: {from: date_released_unix, parse: unix}
+    imdb_id: {from: imdb_id}
+test: {query: breaking bad, imdb_id: tt0903747}

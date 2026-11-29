@@ -1,0 +1,99 @@
+{
+ "searchinfo": {
+  "search": "Zaginiony świat"
+ },
+ "search": [
+  {
+   "id": "Q785255",
+   "label": "The Lost World",
+   "description": "novel by Arthur Conan Doyle",
+   "match": {
+    "type": "label",
+    "language": "pl",
+    "text": "Zaginiony świat"
+   },
+   "aliases": [
+    "Zaginiony świat"
+   ]
+  },
+  {
+   "id": "Q580361",
+   "label": "The Lost World",
+   "description": "1995 novel by Michael Crichton",
+   "match": {
+    "type": "label",
+    "language": "pl",
+    "text": "Zaginiony świat"
+   },
+   "aliases": [
+    "Zaginiony świat"
+   ]
+  },
+  {
+   "id": "Q1219785",
+   "label": "The Lost World",
+   "description": "1925 film directed by Harry O. Hoyt",
+   "match": {
+    "type": "label",
+    "language": "pl",
+    "text": "Zaginiony świat"
+   },
+   "aliases": [
+    "Zaginiony świat"
+   ]
+  },
+  {
+   "id": "Q255456",
+   "label": "The Lost World",
+   "description": "television series",
+   "match": {
+    "type": "label",
+    "language": "pl",
+    "text": "Zaginiony świat"
+   },
+   "aliases": [
+    "Zaginiony świat"
+   ]
+  },
+  {
+   "id": "Q200873",
+   "label": "The Lost World: Jurassic Park",
+   "description": "1997 film directed by Steven Spielberg",
+   "match": {
+    "type": "label",
+    "language": "pl",
+    "text": "Zaginiony świat: Jurassic Park"
+   },
+   "aliases": [
+    "Zaginiony świat: Jurassic Park"
+   ]
+  },
+  {
+   "id": "Q1527783",
+   "label": "The Lost World",
+   "description": "1960 film by Irwin Allen",
+   "match": {
+    "type": "label",
+    "language": "pl",
+    "text": "Zaginiony świat (film 1960)"
+   },
+   "aliases": [
+    "Zaginiony świat (film 1960)"
+   ]
+  },
+  {
+   "id": "Q253616",
+   "label": "The Lost World",
+   "description": "Wikimedia disambiguation page",
+   "match": {
+    "type": "label",
+    "language": "pl",
+    "text": "Zaginiony świat"
+   },
+   "aliases": [
+    "Zaginiony świat"
+   ]
+  }
+ ],
+ "success": 1
+}

@@ -1,0 +1,28 @@
+id: yts
+name: YTS
+kind: json
+categories: [movies]
+content: general
+base_urls: [https://movies-api.accel.li, https://yts.pw]
+search:
+  path: /api/v2/list_movies.json
+  query: {query_term: "{{query}}", limit: "{{limit}}", sort_by: seeds}
+results:
+  rows: data.movies
+  expand: torrents
+  fields:
+    title: {template: "{{movie}} {{quality}} {{source}} {{codec}}-YTS"}
+    movie: {from: parent.title_long}
+    quality: {from: quality}
+    source: {from: type, map: {bluray: BluRay, web: WEBRip}}
+    codec: {from: video_codec}
+    infohash: {from: hash}
+    torrent_url: {from: url}
+    details_url: {from: parent.url}
+    size: {from: size_bytes, parse: bytes}
+    seeders: {from: seeds, parse: int}
+    leechers: {from: peers, parse: int}
+    published: {from: date_uploaded_unix, parse: unix}
+    imdb_id: {from: parent.imdb_code}
+    trusted: {default: "true"}
+test: {query: sintel}

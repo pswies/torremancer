@@ -1,0 +1,46 @@
+{
+  "request": "GET /api/v1/search?limit=50&q=sintel",
+  "rows": 4,
+  "dropped": 0,
+  "skipped": 0,
+  "filtered": 0,
+  "results": [
+    {
+      "title": "Sintel (2010) [720p] [BluRay] [YTS.MX]",
+      "infohash": "a779fa758f2229586eebc2e5960eb32fe5659596",
+      "magnet": "magnet:?xt=urn:btih:a779fa758f2229586eebc2e5960eb32fe5659596&dn=Sintel+%282010%29+%5B720p%5D+%5BBluRay%5D+%5BYTS.MX%5D",
+      "size": 143156284,
+      "seeders": 751,
+      "leechers": 495,
+      "category": "movies",
+      "trusted": true
+    },
+    {
+      "title": "Sintel",
+      "infohash": "08ada5a7a6183aae1e09d831df6748d566095a10",
+      "magnet": "magnet:?xt=urn:btih:08ada5a7a6183aae1e09d831df6748d566095a10&dn=Sintel",
+      "size": 129302391,
+      "seeders": 47,
+      "leechers": 20,
+      "category": "movies"
+    },
+    {
+      "title": "Sintel",
+      "infohash": "5301d943b64fa79bc6e1ab36fae18dec67995bfb",
+      "magnet": "magnet:?xt=urn:btih:5301d943b64fa79bc6e1ab36fae18dec67995bfb&dn=Sintel",
+      "size": 1808420870,
+      "seeders": 12,
+      "leechers": 1,
+      "category": "other"
+    },
+    {
+      "title": "Sintel",
+      "infohash": "e4d37e62d14ba96d29b9e760148803b458aee5b6",
+      "magnet": "magnet:?xt=urn:btih:e4d37e62d14ba96d29b9e760148803b458aee5b6&dn=Sintel",
+      "size": 1808420827,
+      "seeders": 2,
+      "leechers": 1,
+      "category": "other"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+id: fosstorrents
+name: FOSS Torrents
+kind: rss
+categories: [software]
+content: open
+base_urls: [https://fosstorrents.com]
+search:
+  path: /feed/torrents.xml
+  client_filter: true
+results:
+  fields:
+    title: {from: title}
+    torrent_url: {from: link}
+    published: {from: pubDate, parse: rfc1123}
+test: {query: debian}

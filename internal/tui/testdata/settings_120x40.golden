@@ -1,0 +1,40 @@
+ Search: type a title and press Enter                                                                             [all] 
+┌ Downloads ╭ Settings in effect ──────────────────────────────────────────────────────────────────────────╮───────────┐
+│› Sintel (2│   Application                                                                                │           │
+│    ETA 0:4│ ›   version                   v0.4.0                                                         │           │
+│  Big Buck │     commit                    abc1234                                                        │           │
+│           │     built                     2026-03-01T12:00:00Z                                           │ 310 kB/s  │
+│           │     Go                        go1.26.0                                                       │when the   │
+│           │     system                    linux/amd64                                                    │           │
+│           │     running for               8 min                                                          │hen the    │
+│           │                                                                                              │           │
+│           │   Files                                                                                      │           │
+│           │     config file               /home/user/.config/torremancer/config.toml                     │nnected    │
+│           │     data folder               /home/user/.local/share/torremancer                            │in the     │
+│           │     log file                  /home/user/.local/share/torremancer/torremancer.log            │           │
+│           │     state file                /home/user/.local/share/torremancer/state.json                 │.0         │
+│           │     own indexers              /home/user/.config/torremancer/indexers                        │elected    │
+│           │     own title sources         /home/user/.config/torremancer/titles                          │           │
+│           │     download folder           /home/user/Downloads/torremancer                               │.mkv       │
+│           │     free space there          44.2 GB                                                        │           │
+│           │                                                                                              │           │
+│           │   Settings                                                                                   │           │
+│           │     download_dir              /home/user/Downloads/torremancer  (config file)                │           │
+│           │     [search]                                                                                 │           │
+│           │       timeout                 15s                                                            │           │
+│           │       show_adult              false                                                          │           │
+│           │       disabled_indexers       (none)                                                         │           │
+│           │       kind                    all                                                            │           │
+│           │       general_sites           (empty)                                                        │           │
+│           │     [quality]                                                                                │           │
+│           │       resolutions             1080p, 720p, 2160p                                             │           │
+│           │       prefer_codec            x265                                                           │           │
+│           │       max_size_gb             8                                                              │           │
+│           │       weights                 default                                                        │           │
+│           │     [quality.music]                                                                          │           │
+│           │       formats                 mp3-320, mp3-v0, flac, mp3                                     │           │
+│           │                                                                                              │           │
+│           │ ↑/↓ select · the selected line is shown in full · esc or c close                             │           │
+└───────────╰──────────────────────────────────────────────────────────────────────────────────────────────╯───────────┘
+ esc close                                                                                                              
+                                                                                                                        

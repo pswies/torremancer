@@ -1,0 +1,27 @@
+id: rutor
+name: RuTor
+kind: html
+categories: [movies, tv, anime, music, books, software, games, other]
+content: general
+base_urls: [https://rutor.info, https://rutor.is]
+search:
+  path: "/search/0/0/000/0/{{query}}"
+results:
+  rows: "div#index tr:has(a[href^='magnet:'])"
+  fields:
+    title: {from: "a[href^='/torrent/']"}
+    details_url: {from: "a[href^='/torrent/']", attr: href}
+    magnet: {from: "a[href^='magnet:']", attr: href}
+    torrent_url: {from: "a.downgif", attr: href}
+    size: {from: "td:nth-last-child(2)", parse: human_size}
+    seeders: {from: "span.green", parse: int}
+    leechers: {from: "span.red", parse: int}
+    # Dates read "25 Авг 14": day, Russian month abbreviation, two-digit year.
+    day: {from: "td:first-child", regex: "^([0-9]{1,2}) "}
+    month:
+      from: "td:first-child"
+      regex: "^[0-9]+ (\\S+) "
+      map: {Янв: Jan, Фев: Feb, Мар: Mar, Апр: Apr, Май: May, Июн: Jun, Июл: Jul, Авг: Aug, Сен: Sep, Окт: Oct, Ноя: Nov, Дек: Dec}
+    year: {from: "td:first-child", regex: " ([0-9]{2})$"}
+    published: {template: "{{day}} {{month}} {{year}}", parse: "layout:2 Jan 06"}
+test: {query: sintel}

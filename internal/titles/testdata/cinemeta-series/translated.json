@@ -1,0 +1,39 @@
+{
+ "metas": [
+  {
+   "id": "tt0041038",
+   "imdb_id": "tt0041038",
+   "type": "series",
+   "name": "The Lone Ranger",
+   "releaseInfo": "1949"
+  },
+  {
+   "id": "tt5994364",
+   "imdb_id": "tt5994364",
+   "type": "series",
+   "name": "Guardian: The Lonely and Great God",
+   "releaseInfo": "2016"
+  },
+  {
+   "id": "tt1153074",
+   "imdb_id": "tt1153074",
+   "type": "series",
+   "name": "Soy El Solitario",
+   "releaseInfo": "2008"
+  },
+  {
+   "id": "tt0456247",
+   "imdb_id": "tt0456247",
+   "type": "series",
+   "name": "El solitario",
+   "releaseInfo": "1980"
+  },
+  {
+   "id": "tt32178759",
+   "imdb_id": "tt32178759",
+   "type": "series",
+   "name": "Garouden: The Way of the Lone Wolf",
+   "releaseInfo": "2024"
+  }
+ ]
+}

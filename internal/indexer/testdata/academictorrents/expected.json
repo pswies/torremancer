@@ -1,0 +1,31 @@
+{
+  "request": "GET /database.xml",
+  "rows": 6,
+  "dropped": 0,
+  "skipped": 0,
+  "filtered": 4,
+  "results": [
+    {
+      "title": "MNIST",
+      "infohash": "4d563087fb327739d7ec9ee9a0d32c4cb8b0355e",
+      "magnet": "magnet:?xt=urn:btih:4d563087fb327739d7ec9ee9a0d32c4cb8b0355e&dn=MNIST",
+      "torrent_url": "https://academictorrents.com/download/4d563087fb327739d7ec9ee9a0d32c4cb8b0355e.torrent",
+      "details_url": "https://academictorrents.com/details/4d563087fb327739d7ec9ee9a0d32c4cb8b0355e",
+      "size": 15683414,
+      "seeders": -1,
+      "leechers": -1,
+      "category": "other"
+    },
+    {
+      "title": "MNIST Database (mnist.pkl.gz)",
+      "infohash": "323a0048d87ca79b68f12a6350a57776b6a3b7fb",
+      "magnet": "magnet:?xt=urn:btih:323a0048d87ca79b68f12a6350a57776b6a3b7fb&dn=MNIST+Database+%28mnist.pkl.gz%29",
+      "torrent_url": "https://academictorrents.com/download/323a0048d87ca79b68f12a6350a57776b6a3b7fb.torrent",
+      "details_url": "https://academictorrents.com/details/323a0048d87ca79b68f12a6350a57776b6a3b7fb",
+      "size": 16168813,
+      "seeders": -1,
+      "leechers": -1,
+      "category": "other"
+    }
+  ]
+}

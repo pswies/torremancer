@@ -1,0 +1,59 @@
+{
+  "request": "GET /search/?search=sintel",
+  "rows": 5,
+  "dropped": 0,
+  "skipped": 0,
+  "filtered": 0,
+  "results": [
+    {
+      "title": "Sintel",
+      "details_url": "http://fixture.test/torrent/1665460403/Sintel",
+      "size": 129299907,
+      "seeders": 109,
+      "leechers": 74,
+      "category": "other"
+    },
+    {
+      "title": "Sintel - 2010 - Multisubs mkv",
+      "details_url": "http://fixture.test/torrent/1652070301/Sintel---2010---Multisubs-mkv",
+      "size": 462967276,
+      "seeders": 29,
+      "leechers": 41,
+      "category": "other"
+    },
+    {
+      "title": "Sintel 2010 x264 DMRip 1080p mkv",
+      "details_url": "http://fixture.test/torrent/1653875535/Sintel-2010-x264-DMRip-1080p-mkv",
+      "size": 1073741824,
+      "seeders": 16,
+      "leechers": 0,
+      "category": "other"
+    },
+    {
+      "title": "Sintel 2010 2K SURROUND x264-VODO",
+      "details_url": "http://fixture.test/torrent/1652059056/Sintel-2010-2K-SURROUND-x264-VODO",
+      "size": 463365734,
+      "seeders": 4,
+      "leechers": 0,
+      "category": "other"
+    },
+    {
+      "title": "Sintel 2010 720p SURROUND x264-VODO",
+      "details_url": "http://fixture.test/torrent/1652059055/Sintel-2010-720p-SURROUND-x264-VODO",
+      "size": 228946084,
+      "seeders": 1,
+      "leechers": 0,
+      "category": "other"
+    }
+  ],
+  "resolved": {
+    "title": "Sintel",
+    "infohash": "08ada5a7a6183aae1e09d831df6748d566095a10",
+    "magnet": "magnet:?xt=urn:btih:08ADA5A7A6183AAE1E09D831DF6748D566095A10&dn=Sintel&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Fexplodie.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2F9.rarbg.to%3A2710%2Fannounce&tr=udp%3A%2F%2Ftracker.pirateparty.gr%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.internetwarriors.net%3A1337%2Fannounce&tr=udp%3A%2F%2Fp4p.arenabg.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fdenis.stalker.upeer.me%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.si%3A1337%2Fannounce&tr=udp%3A%2F%2Fbt1.archive.org%3A6969%2Fannounce",
+    "details_url": "http://fixture.test/details",
+    "size": 129299907,
+    "seeders": 109,
+    "leechers": 74,
+    "category": "other"
+  }
+}

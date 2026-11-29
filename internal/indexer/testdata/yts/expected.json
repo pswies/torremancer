@@ -1,0 +1,23 @@
+{
+  "request": "GET /api/v2/list_movies.json?limit=50&query_term=sintel&sort_by=seeds",
+  "rows": 1,
+  "dropped": 0,
+  "skipped": 0,
+  "filtered": 0,
+  "results": [
+    {
+      "title": "Sintel (2010) 720p BluRay x264-YTS",
+      "infohash": "a779fa758f2229586eebc2e5960eb32fe5659596",
+      "magnet": "magnet:?xt=urn:btih:a779fa758f2229586eebc2e5960eb32fe5659596&dn=Sintel+%282010%29+720p+BluRay+x264-YTS",
+      "torrent_url": "https://yts.pw/torrent/download/A779FA758F2229586EEBC2E5960EB32FE5659596",
+      "details_url": "https://yts.pw/movies/sintel-2010",
+      "size": 143151596,
+      "seeders": 30,
+      "leechers": 8,
+      "published": "2024-06-15T08:48:29Z",
+      "category": "movies",
+      "imdb_id": "tt1727587",
+      "trusted": true
+    }
+  ]
+}

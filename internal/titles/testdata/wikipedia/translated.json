@@ -1,0 +1,102 @@
+{
+ "batchcomplete": true,
+ "continue": {
+  "gsroffset": 5,
+  "continue": "gsroffset||"
+ },
+ "query": {
+  "pages": [
+   {
+    "pageid": 82748,
+    "ns": 0,
+    "title": "Horror",
+    "index": 4,
+    "langlinks": [
+     {
+      "lang": "en",
+      "title": "Horror fiction"
+     }
+    ],
+    "redirects": [
+     {
+      "pageid": 82786,
+      "ns": 0,
+      "title": "Literatura grozy"
+     },
+     {
+      "pageid": 82788,
+      "ns": 0,
+      "title": "Fantastyka grozy"
+     },
+     {
+      "pageid": 595337,
+      "ns": 0,
+      "title": "Film grozy"
+     }
+    ]
+   },
+   {
+    "pageid": 91211,
+    "ns": 0,
+    "title": "Abraham Van Helsing",
+    "index": 5,
+    "langlinks": [
+     {
+      "lang": "en",
+      "title": "Abraham Van Helsing"
+     }
+    ],
+    "redirects": [
+     {
+      "pageid": 5857147,
+      "ns": 0,
+      "title": "Abraham van Helsing"
+     }
+    ]
+   },
+   {
+    "pageid": 128324,
+    "ns": 0,
+    "title": "Nosferatu – symfonia grozy",
+    "index": 1,
+    "langlinks": [
+     {
+      "lang": "en",
+      "title": "Nosferatu"
+     }
+    ],
+    "redirects": [
+     {
+      "pageid": 2930699,
+      "ns": 0,
+      "title": "Nosferatu - symfonia grozy"
+     }
+    ]
+   },
+   {
+    "pageid": 136839,
+    "ns": 0,
+    "title": "Nosferatu",
+    "index": 3,
+    "langlinks": [
+     {
+      "lang": "en",
+      "title": "Nosferatu (disambiguation)"
+     }
+    ]
+   },
+   {
+    "pageid": 190333,
+    "ns": 0,
+    "title": "Nosferatu wampir",
+    "index": 2,
+    "langlinks": [
+     {
+      "lang": "en",
+      "title": "Nosferatu the Vampyre"
+     }
+    ]
+   }
+  ]
+ }
+}

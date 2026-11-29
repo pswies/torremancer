@@ -1,0 +1,77 @@
+{
+  "request": "POST /v1 {\"search_type\": \"100%\", \"search_field\": \"title\", \"query\": \"sintel\", \"order_by\": \"seeders\", \"order_direction\": \"desc\", \"size\": 50, \"hide_unsafe\": true, \"hide_xxx\": true}",
+  "rows": 6,
+  "dropped": 0,
+  "skipped": 0,
+  "filtered": 0,
+  "results": [
+    {
+      "title": "Sintel (2010) 720p BRRip x264 -YTS",
+      "infohash": "a779fa758f2229586eebc2e5960eb32fe5659596",
+      "magnet": "magnet:?xt=urn:btih:A779FA758F2229586EEBC2E5960EB32FE5659596&dn=Sintel+(2010)+720p+BRRip+x264+-YTS&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fvito-tracker.space%3A6969%2Fannounce&tr=udp%3A%2F%2Fvito-tracker.duckdns.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.theoks.net%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.srv00.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce",
+      "torrent_url": "https://knaben.org/live/dl/yts/?path=Q2ZESjhCbG1QX3lIaEVCRXJGRTByQWN3SkJ6elNLemQzNW5JY0QwT2NFZHZ0Zk03NUdsNUVvWVFvSWthM1dleFFReFJsZU9NWk5FUmw3MlNTVW9lVUg3c2VPV245Yy0tZ0ozMS1MSUhVVGtxOGJYcnlhY2hZdTVQbDRNWlFOUHltLTROVERkRW5MQTFQZGNVSEhhRUJUVm1YcWVwTmJIZk5MNHBJSjIyUjVHSkhrTmx2eGJLQl94WUVQOUg4aGJZUmZwRVdfVHVqUm1weTlQdnRUV0N1NFBqdXhr&file=Sintel+(2010)+720p+BRRip+x264+-YTS&knabensource=https%3A%2F%2Fyts.gg%2Fmovies%2Fsintel-2010",
+      "details_url": "https://yts.gg/movies/sintel-2010",
+      "size": 143151596,
+      "seeders": 23,
+      "leechers": 4,
+      "published": "2024-06-15T08:48:29Z",
+      "category": "movies"
+    },
+    {
+      "title": "Sintel.2010.1080p.WEB.H264-CLASSiCALHD",
+      "infohash": "43f4001de4ab25d521c63684e2b69804193ed9d9",
+      "magnet": "magnet:?xt=urn:btih:43F4001DE4AB25D521C63684E2B69804193ED9D9&dn=Sintel.2010.1080p.WEB.H264-CLASSiCALHD&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.bittor.pw%3A1337%2Fannounce&tr=udp%3A%2F%2Fpublic.popcorn-tracker.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fglotorrents.pw%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftorrent.gresille.org%3A80%2Fannounce&tr=udp%3A%2F%2Fp4p.arenabg.com%3A1337&tr=udp%3A%2F%2Ftracker.internetwarriors.net%3A1337",
+      "details_url": "https://knaben.xyz/thepiratebay/description.php?id=79925957",
+      "size": 583689809,
+      "seeders": 22,
+      "leechers": 3,
+      "published": "2025-07-22T19:50:24Z",
+      "category": "movies"
+    },
+    {
+      "title": "Sintel.2010.720p.WEB.H264-CLASSiCALHD",
+      "infohash": "150922bce30a1091e347741ebbf96072593a69b4",
+      "magnet": "magnet:?xt=urn:btih:150922BCE30A1091E347741EBBF96072593A69B4&dn=Sintel.2010.720p.WEB.H264-CLASSiCALHD&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fvito-tracker.space%3A6969%2Fannounce&tr=udp%3A%2F%2Fvito-tracker.duckdns.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.theoks.net%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.srv00.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce",
+      "details_url": "https://knaben.xyz/thepiratebay/description.php?id=79925846",
+      "size": 380905448,
+      "seeders": 5,
+      "leechers": 9,
+      "published": "2025-07-22T19:24:44Z",
+      "category": "movies"
+    },
+    {
+      "title": "Sintel",
+      "infohash": "19288989fd99a41ad24f30c23b0271e0a825ac5f",
+      "magnet": "magnet:?xt=urn:btih:19288989FD99A41AD24F30C23B0271E0A825AC5F&dn=Sintel&tr=http%3A%2F%2Fp4p.arenabg.com%3A1337%2Fannounce&tr=udp%3A%2F%2F47.ip-51-68-199.eu%3A6969%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2780%2Fannounce&tr=udp%3A%2F%2F9.rarbg.to%3A2710%2Fannounce&tr=udp%3A%2F%2F9.rarbg.to%3A2730%2Fannounce&tr=udp%3A%2F%2F9.rarbg.to%3A2920%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.cyberia.is%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.internetwarriors.net%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337&tr=udp%3A%2F%2Ftracker.pirateparty.gr%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.tiny-vps.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "details_url": "https://knaben.xyz/thepiratebay/description.php?id=5925652",
+      "size": 463365734,
+      "seeders": 3,
+      "leechers": 0,
+      "published": "2010-11-01T00:00:00Z",
+      "category": "movies"
+    },
+    {
+      "title": "[Devil-fansub] Sintel 2010[BluRay][B8D00F91]. mkv",
+      "infohash": "d8ffc008b02c79e68510afaa851838b604d7ba70",
+      "magnet": "magnet:?xt=urn:btih:3D74ACFQFR46NBIQV6VIKGBYWYCNPOTQ&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "torrent_url": "https://knaben.org/live/dl/tokyotosho/?path=Q2ZESjhFdDNkZXhnYkVSRWwteVhmUWstV2lPb0hNSENQd2JiWHhKelpveFdOMWUwWHlaMWxzS3RkM1UyOGdMa2ZRMUJZVVBrVWNlZktjbGs3b0RybW83bkRHX3ZTWkJjU1FPT210cXZheVN3VmI2OWhFZGxJN19zRllLT1hTa2xCTWdtY2xNcUdITkhrYWVkSVBHTHlkYUs1S3dneXAxeFdzT3ZCdTZJbVRmQ2l0aDA&file=%5BDevil-fansub%5D+Sintel+2010%5BBluRay%5D%5BB8D00F91%5D.+mkv&knabensource=https%3A%2F%2Fwww.tokyotosho.info%2Fdetails.php%3Fid%3D1917857",
+      "details_url": "https://www.tokyotosho.info/details.php?id=1917857",
+      "size": 548908564,
+      "seeders": 0,
+      "leechers": 0,
+      "published": "2024-10-14T18:15:00Z",
+      "category": "other"
+    },
+    {
+      "title": "Sintel.2010.820p.H264",
+      "infohash": "185c5b406cb2726ac51d03b9006426f07e293452",
+      "magnet": "magnet:?xt=urn:btih:185C5B406CB2726AC51D03B9006426F07E293452&dn=Sintel.2010.820p.H264&tr=http%3A%2F%2Fp4p.arenabg.com%3A1337%2Fannounce&tr=udp%3A%2F%2F47.ip-51-68-199.eu%3A6969%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2780%2Fannounce&tr=udp%3A%2F%2F9.rarbg.to%3A2710%2Fannounce&tr=udp%3A%2F%2F9.rarbg.to%3A2730%2Fannounce&tr=udp%3A%2F%2F9.rarbg.to%3A2920%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.cyberia.is%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.internetwarriors.net%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337&tr=udp%3A%2F%2Ftracker.pirateparty.gr%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.tiny-vps.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "details_url": "https://knaben.xyz/thepiratebay/description.php?id=6260086",
+      "size": 183322542,
+      "seeders": 2,
+      "leechers": 2,
+      "published": "2011-03-21T00:00:00Z",
+      "category": "tv"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "request": "GET /api/get-torrents?imdb_id=0903747&limit=50",
+  "rows": 5,
+  "dropped": 0,
+  "skipped": 0,
+  "filtered": 0,
+  "results": [
+    {
+      "title": "Pioneer One S02E02 The Long Road Part 02 REPACK 480p x264-mSD EZTV",
+      "infohash": "1697fa425af41580da18a07b3dd0bc6b589c51a0",
+      "magnet": "magnet:?xt=urn:btih:1697fa425af41580da18a07b3dd0bc6b589c51a0&dn=Pioneer.One.S02E02.The.Long.Road.Part.02.REPACK.480p.x264-mSD%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce",
+      "size": 924303336,
+      "seeders": 0,
+      "leechers": 1,
+      "published": "2019-05-04T19:55:16Z",
+      "category": "tv",
+      "imdb_id": "tt0903747"
+    },
+    {
+      "title": "Pioneer One S09E02 The Student Becomes The Master Part 02 480p x264-mSD EZTV",
+      "infohash": "738424f563462969f67887e154713ef3d943ac23",
+      "magnet": "magnet:?xt=urn:btih:738424f563462969f67887e154713ef3d943ac23&dn=Pioneer.One.S09E02.The.Student.Becomes.The.Master.Part.02.480p.x264-mSD%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce",
+      "size": 1536452144,
+      "seeders": 0,
+      "leechers": 0,
+      "published": "2019-05-04T19:41:04Z",
+      "category": "tv",
+      "imdb_id": "tt0903747"
+    },
+    {
+      "title": "Pioneer One S09E03 The Student Becomes The Master Part 03 480p x264-mSD EZTV",
+      "infohash": "86e3c8da2dd7569ca9312f71dd52c7778d694a9c",
+      "magnet": "magnet:?xt=urn:btih:86e3c8da2dd7569ca9312f71dd52c7778d694a9c&dn=Pioneer.One.S09E03.The.Student.Becomes.The.Master.Part.03.480p.x264-mSD%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce",
+      "size": 1127026713,
+      "seeders": 0,
+      "leechers": 0,
+      "published": "2019-05-04T19:11:28Z",
+      "category": "tv",
+      "imdb_id": "tt0903747"
+    },
+    {
+      "title": "Pioneer One S09E01 The Student Becomes The Master Part 01 480p x264-mSD EZTV",
+      "infohash": "4e132018ba28579ad901df7c3e289d070b9f19f2",
+      "magnet": "magnet:?xt=urn:btih:4e132018ba28579ad901df7c3e289d070b9f19f2&dn=Pioneer.One.S09E01.The.Student.Becomes.The.Master.Part.01.480p.x264-mSD%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce",
+      "size": 1330150192,
+      "seeders": 0,
+      "leechers": 0,
+      "published": "2019-05-04T18:49:12Z",
+      "category": "tv",
+      "imdb_id": "tt0903747"
+    },
+    {
+      "title": "Pioneer One S08E04 Herodotus And Friends 480p x264-mSD EZTV",
+      "infohash": "14004b4a956716e254b8e8541eb2dbf097f71412",
+      "magnet": "magnet:?xt=urn:btih:14004b4a956716e254b8e8541eb2dbf097f71412&dn=Pioneer.One.S08E04.Herodotus.And.Friends.480p.x264-mSD%5Beztvx.to%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://tracker.dler.org:6969/announce&tr=https://tracker.moeblog.cn:443/announce&tr=https://tracker.zhuqiy.com:443/announce&tr=udp://open.dstud.io:6969/announce",
+      "size": 463124266,
+      "seeders": 0,
+      "leechers": 0,
+      "published": "2019-05-04T18:24:00Z",
+      "category": "tv",
+      "imdb_id": "tt0903747"
+    }
+  ]
+}

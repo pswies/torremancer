@@ -1,0 +1,43 @@
+# Go build output
+/torremancer
+/bin/
+/dist/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Coverage
+coverage.*
+*.coverprofile
+*.cov
+
+# Go workspace
+go.work
+go.work.sum
+
+# Dependencies (modules are not vendored)
+/vendor/
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*~
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+credentials*.json
+.claude/settings.local.json
+
+# Downloaded content
+downloads/
+*.torrent
+*.part

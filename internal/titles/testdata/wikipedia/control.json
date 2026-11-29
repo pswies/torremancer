@@ -1,0 +1,71 @@
+{
+ "batchcomplete": true,
+ "continue": {
+  "gsroffset": 5,
+  "continue": "gsroffset||"
+ },
+ "query": {
+  "pages": [
+   {
+    "pageid": 130505,
+    "ns": 0,
+    "title": "Noc żywych trupów (film 1968)",
+    "index": 3,
+    "langlinks": [
+     {
+      "lang": "en",
+      "title": "Night of the Living Dead"
+     }
+    ]
+   },
+   {
+    "pageid": 915285,
+    "ns": 0,
+    "title": "Night of the Living Dead",
+    "index": 1,
+    "langlinks": [
+     {
+      "lang": "en",
+      "title": "Night of the Living Dead (EP)"
+     }
+    ]
+   },
+   {
+    "pageid": 1160065,
+    "ns": 0,
+    "title": "Noc żywych trupów (film 1990)",
+    "index": 4,
+    "langlinks": [
+     {
+      "lang": "en",
+      "title": "Night of the Living Dead (1990 film)"
+     }
+    ]
+   },
+   {
+    "pageid": 1816596,
+    "ns": 0,
+    "title": "Night of the Day of the Dawn of the Son of the Bride of the Return of the Revenge of the Terror of the Attack of the Evil, Mutant, Alien, Flesh Eating, Hellbound, Zombified Living Dead Part 2: In Shocking 2-D",
+    "index": 5,
+    "langlinks": [
+     {
+      "lang": "en",
+      "title": "Night of the Day of the Dawn of the Son of the Bride of the Return of the Revenge of the Terror of the Attack of the Evil, Mutant, Alien, Flesh Eating, Hellbound, Zombified Living Dead"
+     }
+    ]
+   },
+   {
+    "pageid": 3200051,
+    "ns": 0,
+    "title": "Night of the Living Dead Boys",
+    "index": 2,
+    "langlinks": [
+     {
+      "lang": "en",
+      "title": "Night of the Living Dead Boys"
+     }
+    ]
+   }
+  ]
+ }
+}

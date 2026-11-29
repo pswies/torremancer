@@ -1,0 +1,47 @@
+{
+ "searchinfo": {
+  "search": "noc żywych trupów"
+ },
+ "search": [
+  {
+   "id": "Q623051",
+   "label": "Night of the Living Dead",
+   "description": "1968 American independent zombie horror film by George A. Romero",
+   "match": {
+    "type": "label",
+    "language": "pl",
+    "text": "Noc żywych trupów"
+   },
+   "aliases": [
+    "Noc żywych trupów"
+   ]
+  },
+  {
+   "id": "Q545417",
+   "label": "Night of the Living Dead",
+   "description": "1990 film directed by Tom Savini",
+   "match": {
+    "type": "label",
+    "language": "pl",
+    "text": "Noc żywych trupów"
+   },
+   "aliases": [
+    "Noc żywych trupów"
+   ]
+  },
+  {
+   "id": "Q404038",
+   "label": "Night of the Living Dead",
+   "description": "Wikimedia disambiguation page",
+   "match": {
+    "type": "label",
+    "language": "pl",
+    "text": "Noc żywych trupów"
+   },
+   "aliases": [
+    "Noc żywych trupów"
+   ]
+  }
+ ],
+ "success": 1
+}

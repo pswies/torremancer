@@ -1,0 +1,22 @@
+id: subsplease
+name: SubsPlease
+kind: json
+categories: [anime]
+content: general
+base_urls: [https://subsplease.org]
+search:
+  path: /api/
+  query: {f: search, tz: UTC, s: "{{query}}"}
+results:
+  rows: "@values"
+  expand: downloads
+  fields:
+    title: {template: "[SubsPlease] {{show}} - {{episode}} ({{res}}p)"}
+    show: {from: parent.show}
+    episode: {from: parent.episode}
+    res: {from: res}
+    magnet: {from: magnet}
+    size: {from: magnet, regex: '[?&]xl=(\d+)', parse: bytes}
+    published: {from: parent.release_date, parse: rfc1123}
+    trusted: {default: "true"}
+test: {query: one piece}

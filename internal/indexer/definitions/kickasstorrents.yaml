@@ -1,0 +1,28 @@
+id: kickasstorrents
+name: Kickass Torrents
+kind: html
+categories: [movies, tv, anime, music, books, software, games, adult, other]
+content: general
+base_urls: [https://kickasstorrents.to, https://katcr.to]
+search:
+  path: "/usearch/{{query}}/"
+results:
+  rows: "table.data tr:has(a.cellMainLink)"
+  fields:
+    title: {from: "a.cellMainLink"}
+    details_url: {from: "a.cellMainLink", attr: href}
+    size: {from: "td.nobr", parse: human_size}
+    seeders: {from: "td.green", parse: int}
+    leechers: {from: "td.red", parse: int}
+    category:
+      from: "div.markeredBlock span strong a"
+      attr: href
+      regex: "^/([a-z]+)/"
+      map: {movies: movies, documentaries: movies, tv: tv, anime: anime, music: music, books: books, apps: software, games: games, xxx: adult}
+      default: other
+    trusted: {from: "i.ka-verify", attr: title, in: [Verified Uploader]}
+detail:
+  fields:
+    magnet: {from: "a[href^='magnet:']", attr: href}
+    infohash: {from: "span:contains('Torrent hash:')", regex: "([0-9A-Fa-f]{40})"}
+test: {query: sintel}
