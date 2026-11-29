@@ -6,13 +6,13 @@ toolchain go1.27.4
 
 require (
 	charm.land/bubbles/v2 v2.2.2
-	charm.land/bubbletea/v2 v2.1.2
+	charm.land/bubbletea/v2 v2.2.0
 	charm.land/lipgloss/v2 v2.1.1
 	github.com/PuerkitoBio/goquery v1.14.0
 	github.com/anacrolix/dht/v2 v2.24.0
 	github.com/anacrolix/torrent v1.63.0
 	github.com/autobrr/rls v0.11.0
-	github.com/charmbracelet/x/ansi v0.11.10
+	github.com/charmbracelet/x/ansi v0.12.0
 	github.com/modelcontextprotocol/go-sdk v1.8.0
 	github.com/pelletier/go-toml/v2 v2.4.3
 	github.com/remko/go-mkvparse v0.14.0
