@@ -94,6 +94,10 @@ changelog:
       - '^(docs|test|chore|ci|build|style)(\(.*\))?!?:'
       - '^Merge '
 
+# The workflow publishes the draft once the build provenance is recorded.
+# A published release cannot be changed afterwards. A rerun of the workflow
+# replaces the draft left by a failed run, so one draft exists per tag.
 release:
-  draft: false
+  draft: true
+  replace_existing_draft: true
   prerelease: auto
