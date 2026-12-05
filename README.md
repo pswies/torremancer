@@ -27,7 +27,7 @@ Pick one of four ways. Each gives you the same program; releases are on the [Rel
 Set the version you want; the shell works out your system and processor:
 
 ```sh
-VERSION=0.7.0
+VERSION=0.7.1
 OS=$(uname -s | tr '[:upper:]' '[:lower:]')            # darwin or linux
 ARCH=$(uname -m)
 case "$ARCH" in x86_64) ARCH=amd64 ;; aarch64) ARCH=arm64 ;; esac
@@ -43,6 +43,8 @@ Check that the archive is intact. The command should print the archive's name fo
 shasum -a 256 --check --ignore-missing checksums.txt   # macOS
 sha256sum --check --ignore-missing checksums.txt       # Linux
 ```
+
+To also check that the files come from this project, see [Checking a download](docs/guide.md#checking-a-download) in the guide.
 
 Unpack it and put the program on your `PATH`:
 
@@ -60,7 +62,7 @@ If you downloaded the archive with a web browser on macOS, remove the download m
 The package puts the program in `/usr/bin`, and the package manager can remove it later. Download the package for your system and processor, then install it:
 
 ```sh
-VERSION=0.7.0
+VERSION=0.7.1
 BASE="https://github.com/pswies/torremancer/releases/download/v${VERSION}"
 
 # Debian, Ubuntu (processor: amd64 or arm64)

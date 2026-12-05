@@ -29,6 +29,7 @@ Each release on the [Releases page](https://github.com/pswies/torremancer/releas
 - **Linux packages** for Debian and Ubuntu (`torremancer_<version>_<arch>.deb`, where the architecture is written `amd64` or `arm64`) and for Fedora and similar systems (`torremancer-<version>-1.<arch>.rpm`, where the architecture is written `x86_64` or `aarch64`).
 - **A software bill of materials (SBOM)** next to every archive and package, named after it with `.sbom.json` added. It lists every library built into the program, in the SPDX format, for security scanners.
 - **`checksums.txt`**, the SHA-256 checksums of all the files above.
+- **`checksums.txt.sigstore.json`**, a signature of `checksums.txt` that shows it was made by this project's release workflow. [Checking a download](#checking-a-download) explains how to use it.
 
 The file names contain the version without its leading `v`, so a download link names the release: `https://github.com/pswies/torremancer/releases/download/v0.7.0/torremancer_0.7.0_linux_amd64.tar.gz`. The four archives are:
 
@@ -51,6 +52,42 @@ sha256sum --check --ignore-missing checksums.txt
 ```
 
 `--ignore-missing` skips the files listed in `checksums.txt` that you did not download.
+
+The checksum check proves only that the file matches `checksums.txt`. Someone who could replace the file could also replace `checksums.txt`. The two checks below show that the files come from this project. Releases up to v0.7.0 carry checksums only. Both checks work for v0.7.1 and later.
+
+#### Checking that `checksums.txt` comes from this project
+
+The release workflow signs `checksums.txt` with [cosign](https://docs.sigstore.dev/cosign/system_config/installation/), a tool of the [Sigstore](https://www.sigstore.dev) project. The signing is keyless: there is no long-lived key to keep secret or to steal. Instead, GitHub vouches for the workflow run, and Sigstore issues a short-lived certificate naming that workflow. The signature, the certificate and an entry in Sigstore's public log go into one file, `checksums.txt.sigstore.json`. This file is called a Sigstore bundle.
+
+Download the bundle into the same folder as `checksums.txt`:
+
+```sh
+curl -LO "$BASE/checksums.txt.sigstore.json"
+```
+
+`$BASE` is the release's download address, as set in the [README](../README.md#a-program-archive-macos-and-linux). Then check the signature:
+
+```sh
+cosign verify-blob \
+  --bundle checksums.txt.sigstore.json \
+  --certificate-identity-regexp '^https://github\.com/pswies/torremancer/\.github/workflows/release\.yml@refs/tags/v' \
+  --certificate-oidc-issuer https://token.actions.githubusercontent.com \
+  checksums.txt
+```
+
+It should print `Verified OK`. The two `--certificate` options say who must have signed: the `release.yml` workflow of this repository, run for a version tag, with GitHub as the identity provider. A file signed by anyone else fails the check. Check the signature first, then run the checksum check above.
+
+#### Checking the build provenance of a file
+
+Build provenance is a signed record of how a file was built: the repository, the commit, the workflow and the run. The release workflow records it for every file listed in `checksums.txt`. GitHub keeps these records, called attestations, with the repository.
+
+The [GitHub CLI](https://cli.github.com) (`gh`) checks a downloaded file against them. It must be signed in to GitHub (`gh auth login`):
+
+```sh
+gh attestation verify torremancer_0.7.1_linux_amd64.tar.gz --repo pswies/torremancer
+```
+
+It should print `✓ Verification succeeded!`, followed by the workflow that built the file. This check does not need `checksums.txt`.
 
 ### The macOS download mark
 

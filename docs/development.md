@@ -50,7 +50,9 @@ Releases are built by [GoReleaser](https://goreleaser.com) from `.goreleaser.yam
 3. packs one `tar.gz` archive per system, with the README and the licence, and builds the `.deb` and `.rpm` packages for Linux;
 4. writes a software bill of materials (SBOM) in the SPDX format for every archive and package, with [Syft](https://github.com/anchore/syft);
 5. writes `checksums.txt` with the SHA-256 checksum of every file;
-6. publishes all of them on the Releases page, with a list of changes taken from the commit messages. Commits whose subject starts with `docs`, `test`, `chore`, `ci`, `build` or `style` are left out of that list. A tag with a suffix, such as `v1.0.0-rc.1`, is published as a pre-release.
+6. signs `checksums.txt` with [cosign](https://github.com/sigstore/cosign), keyless: the workflow's GitHub OIDC token gets a short-lived Sigstore certificate, and the signature, certificate and transparency log entry go into `checksums.txt.sigstore.json`;
+7. publishes all of them on the Releases page, with a list of changes taken from the commit messages. Commits whose subject starts with `docs`, `test`, `chore`, `ci`, `build` or `style` are left out of that list. A tag with a suffix, such as `v1.0.0-rc.1`, is published as a pre-release;
+8. records a signed build provenance attestation for every file listed in `checksums.txt`, with [`actions/attest`](https://github.com/actions/attest). GitHub stores it with the repository.
 
 The file times inside the build come from the commit, so the same commit builds the same bytes.
 
@@ -60,4 +62,4 @@ Before changing `.goreleaser.yaml`, check it with the same GoReleaser version th
 go run github.com/goreleaser/goreleaser/v2@v2.20.3 check
 ```
 
-A user checks a downloaded file against `checksums.txt`; the [user guide](guide.md#checking-a-download) shows how.
+A user checks a downloaded file against `checksums.txt`, checks the signature of `checksums.txt` with cosign, and checks a file's provenance with `gh attestation verify`; the [user guide](guide.md#checking-a-download) shows how.
