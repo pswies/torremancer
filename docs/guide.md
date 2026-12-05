@@ -65,7 +65,7 @@ Download the bundle into the same folder as `checksums.txt`:
 curl -LO "$BASE/checksums.txt.sigstore.json"
 ```
 
-`$BASE` is the release's download address, as set in the [README](../README.md#a-program-archive-macos-and-linux). Then check the signature:
+`$BASE` is the release's download address, as set in the [README](../README.md#b-program-archive-macos-and-linux). Then check the signature:
 
 ```sh
 cosign verify-blob \
@@ -97,6 +97,20 @@ On macOS, a file downloaded through a web browser is marked as coming from the i
 xattr -d com.apple.quarantine ~/.local/bin/torremancer
 ```
 
+### Installing with Homebrew
+
+The Homebrew tap [pswies/homebrew-tap](https://github.com/pswies/homebrew-tap) holds a cask for torremancer. A cask is Homebrew's recipe for a ready-built program. It works on macOS and on Linux, for `amd64` and `arm64`:
+
+```sh
+brew install pswies/tap/torremancer   # install
+brew upgrade torremancer              # update to the latest release
+brew uninstall torremancer            # remove
+```
+
+The first command also adds the tap. The cask downloads the archive for your system from the Releases page, checks its SHA-256 checksum and puts `torremancer` on Homebrew's `PATH`. On macOS, it removes the download mark after installing. The release workflow updates the cask after each release. Pre-releases are not added to the tap.
+
+Removing the cask keeps your settings, downloads and the state file, as described in [Where files are kept](#where-files-are-kept).
+
 ### Linux packages
 
 A package puts the program in `/usr/bin`, the README in `/usr/share/doc/torremancer`, and the licence where the system expects it: `/usr/share/doc/torremancer/copyright` from the `.deb` package, `/usr/share/licenses/torremancer/LICENSE` from the `.rpm` package. The system's package manager can then upgrade or remove it:
@@ -120,7 +134,7 @@ You need Go 1.26 or newer:
 go install github.com/pswies/torremancer/cmd/torremancer@latest
 ```
 
-This puts `torremancer` in `$(go env GOPATH)/bin`, usually `~/go/bin`. A program installed this way knows its version, such as `v0.7.2`, but not its commit or build date, so `torremancer version` prints only the version. See [Building from source](../README.md#d-build-from-source) for the other ways to build.
+This puts `torremancer` in `$(go env GOPATH)/bin`, usually `~/go/bin`. A program installed this way knows its version, such as `v0.7.2`, but not its commit or build date, so `torremancer version` prints only the version. See [Building from source](../README.md#e-build-from-source) for the other ways to build.
 
 ## Getting started
 
