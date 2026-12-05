@@ -1,7 +1,8 @@
 # Release build: four static binaries (Linux and macOS, amd64 and arm64),
 # one tar.gz archive each, .deb and .rpm packages for Linux, an SPDX SBOM
-# for every archive and package, and a SHA-256 checksum file covering all
-# of them.
+# for every archive and package, a SHA-256 checksum file covering all of
+# them, and a keyless cosign signature of the checksum file as a Sigstore
+# bundle.
 version: 2
 
 project_name: torremancer
@@ -72,6 +73,18 @@ sboms:
 checksum:
   name_template: checksums.txt
   algorithm: sha256
+
+# Keyless signing: cosign must be on PATH and the job needs an OIDC token
+# (id-token: write); the release workflow provides both. The Sigstore bundle
+# holds the signature, the short-lived certificate naming the workflow, and
+# the transparency log entry, so `cosign verify-blob --bundle` needs nothing
+# else.
+signs:
+  - id: checksums
+    cmd: cosign
+    artifacts: checksum
+    signature: "${artifact}.sigstore.json"
+    args: ["sign-blob", "--bundle=${signature}", "${artifact}", "--yes"]
 
 changelog:
   use: git
