@@ -87,7 +87,7 @@ The [GitHub CLI](https://cli.github.com) (`gh`) checks a downloaded file against
 gh attestation verify torremancer_0.7.1_linux_amd64.tar.gz --repo pswies/torremancer
 ```
 
-It should print `✓ Verification succeeded!`, followed by the workflow that built the file. This check does not need `checksums.txt`.
+In a terminal, it prints `✓ Verification succeeded!`, followed by the workflow that built the file. In a script, it prints nothing on success; its exit status is 0 when the check passes and not 0 when it fails. This check does not need `checksums.txt`.
 
 ### The macOS download mark
 
@@ -120,7 +120,7 @@ You need Go 1.26 or newer:
 go install github.com/pswies/torremancer/cmd/torremancer@latest
 ```
 
-This puts `torremancer` in `$(go env GOPATH)/bin`, usually `~/go/bin`. A program installed this way reports its version as `dev`, because only the release build and `make build` fill in the version; see [Building from source](../README.md#d-build-from-source).
+This puts `torremancer` in `$(go env GOPATH)/bin`, usually `~/go/bin`. A program installed this way knows its version, such as `v0.7.2`, but not its commit or build date, so `torremancer version` prints only the version. See [Building from source](../README.md#d-build-from-source) for the other ways to build.
 
 ## Getting started
 
@@ -232,7 +232,7 @@ The program needs a terminal at least 60 columns wide and 12 rows high; a smalle
 | `torremancer titles lookup <query>` | Shows which other titles a search for the query also uses, and what each title source answered. |
 | `torremancer config path` | Prints where the configuration file is. |
 | `torremancer config show [--json]` | Prints the settings in effect and where each value comes from, the build and the files in use; `--json` prints the same as JSON. See [Seeing the settings in effect](#seeing-the-settings-in-effect). |
-| `torremancer version` | Prints the version, the commit it was built from, and the build date. |
+| `torremancer version` | Prints the version and, when the build records them, the commit it was built from and the build date. |
 
 | Flag | Meaning |
 |---|---|

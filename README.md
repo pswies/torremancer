@@ -24,10 +24,10 @@ Pick one of four ways. Each gives you the same program; releases are on the [Rel
 
 ### A. Program archive (macOS and Linux)
 
-Set the version you want; the shell works out your system and processor:
+The first line looks up the latest release, and the shell works out your system and processor. To pick another release, set `VERSION` by hand instead, such as `VERSION=0.7.1`.
 
 ```sh
-VERSION=0.7.1
+VERSION=$(curl -fsSLI -o /dev/null -w '%{url_effective}' https://github.com/pswies/torremancer/releases/latest | sed 's|.*/v||')
 OS=$(uname -s | tr '[:upper:]' '[:lower:]')            # darwin or linux
 ARCH=$(uname -m)
 case "$ARCH" in x86_64) ARCH=amd64 ;; aarch64) ARCH=arm64 ;; esac
@@ -59,10 +59,10 @@ If you downloaded the archive with a web browser on macOS, remove the download m
 
 ### B. Linux package (Debian, Ubuntu, Fedora)
 
-The package puts the program in `/usr/bin`, and the package manager can remove it later. Download the package for your system and processor, then install it:
+The package puts the program in `/usr/bin`, and the package manager can remove it later. Download the package for your system and processor, then install it. As in A, you can set `VERSION` by hand to pick another release:
 
 ```sh
-VERSION=0.7.1
+VERSION=$(curl -fsSLI -o /dev/null -w '%{url_effective}' https://github.com/pswies/torremancer/releases/latest | sed 's|.*/v||')
 BASE="https://github.com/pswies/torremancer/releases/download/v${VERSION}"
 
 # Debian, Ubuntu (processor: amd64 or arm64)
@@ -93,7 +93,7 @@ make build
 ./dist/torremancer version
 ```
 
-`make build` writes the program to `dist/torremancer`, which you can run from there or move to `~/.local/bin`. It is one static file, built without C code, and `torremancer version` prints the version, commit and build date, taken from `git describe` (such as `v0.7.0` on a tagged commit). A plain `go build ./cmd/torremancer` works too, but its program reports its version as `dev`. [Development](docs/development.md) has the test and release commands.
+`make build` writes the program to `dist/torremancer`, which you can run from there or move to `~/.local/bin`. It is one static file, built without C code, and `torremancer version` prints the version, commit and build date, taken from `git describe` (such as `v0.7.0` on a tagged commit). A plain `go build ./cmd/torremancer` works too. Its program takes the version from Go's own build record instead: the tag on a tagged commit, otherwise a longer Go version such as `v0.7.2-0.20261205141812-9d81615c84ec`, with `+dirty` added when there are uncommitted changes. [Development](docs/development.md) has the test and release commands.
 
 The [user guide](docs/guide.md#installing) lists every release file and explains how to [check any download](docs/guide.md#checking-a-download), packages included.
 
@@ -110,6 +110,7 @@ The [user guide](docs/guide.md#installing) lists every release file and explains
 - [User guide](docs/guide.md): the interface and its keys, commands and flags, the configuration file, how the best release is chosen, music, subtitles, the sites searched, translated titles, network binding, seeding, and where files are kept.
 - [Integrations](docs/integrations.md): the local HTTP API and the MCP server for language models.
 - [Development](docs/development.md): how torremancer is built, the development commands, and how releases are made.
+- [Contributing](CONTRIBUTING.md): how to report a bug, propose a change and send a pull request.
 
 ## Legal note
 

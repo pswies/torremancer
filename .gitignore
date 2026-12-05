@@ -35,7 +35,6 @@ go.work.sum
 *.pem
 *.key
 credentials*.json
-.claude/settings.local.json
 
 # Downloaded content
 downloads/

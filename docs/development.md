@@ -51,8 +51,11 @@ Releases are built by [GoReleaser](https://goreleaser.com) from `.goreleaser.yam
 4. writes a software bill of materials (SBOM) in the SPDX format for every archive and package, with [Syft](https://github.com/anchore/syft);
 5. writes `checksums.txt` with the SHA-256 checksum of every file;
 6. signs `checksums.txt` with [cosign](https://github.com/sigstore/cosign), keyless: the workflow's GitHub OIDC token gets a short-lived Sigstore certificate, and the signature, certificate and transparency log entry go into `checksums.txt.sigstore.json`;
-7. publishes all of them on the Releases page, with a list of changes taken from the commit messages. Commits whose subject starts with `docs`, `test`, `chore`, `ci`, `build` or `style` are left out of that list. A tag with a suffix, such as `v1.0.0-rc.1`, is published as a pre-release;
-8. records a signed build provenance attestation for every file listed in `checksums.txt`, with [`actions/attest`](https://github.com/actions/attest). GitHub stores it with the repository.
+7. uploads all of them to a draft release, with a list of changes taken from the commit messages. Commits whose subject starts with `docs`, `test`, `chore`, `ci`, `build` or `style` are left out of that list. A tag with a suffix, such as `v1.0.0-rc.1`, makes it a pre-release. A draft is visible only to the maintainers;
+8. records a signed build provenance attestation for every file listed in `checksums.txt`, with [`actions/attest`](https://github.com/actions/attest). GitHub stores it with the repository;
+9. publishes the draft with `gh release edit --draft=false`. A release is marked as the latest one, and a pre-release keeps its mark.
+
+The repository has GitHub's immutable releases turned on: once published, a release and its files cannot be changed. Publishing is therefore the last step. If an earlier step fails, the draft stays unpublished, and running the workflow again replaces it.
 
 The file times inside the build come from the commit, so the same commit builds the same bytes.
 
