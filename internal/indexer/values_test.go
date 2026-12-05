@@ -1,6 +1,7 @@
 package indexer
 
 import (
+	"math"
 	"net/url"
 	"testing"
 	"time"
@@ -154,6 +155,24 @@ func TestAbsoluteURL(t *testing.T) {
 	} {
 		if got := absoluteURL(base, in); got != want {
 			t.Errorf("absoluteURL(%q) = %q, want %q", in, got, want)
+		}
+	}
+}
+
+func TestClampInt(t *testing.T) {
+	tests := []struct {
+		in   int64
+		want int
+	}{
+		{0, 0},
+		{42, 42},
+		{-1, 0},
+		{math.MinInt64, 0},
+		{math.MaxInt64, math.MaxInt},
+	}
+	for _, tt := range tests {
+		if got := clampInt(tt.in); got != tt.want {
+			t.Errorf("clampInt(%d) = %d, want %d", tt.in, got, tt.want)
 		}
 	}
 }

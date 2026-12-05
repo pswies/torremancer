@@ -6,6 +6,7 @@ import (
 	"errors"
 	"fmt"
 	"io"
+	"math"
 	"net/url"
 	"slices"
 	"strconv"
@@ -598,10 +599,14 @@ func setString(dst *string, v string) {
 	}
 }
 
+// clampInt converts a count to int, limiting it to the range from zero to
+// the largest int of the platform.
 func clampInt(n int64) int {
-	const maxInt = int64(^uint(0) >> 1)
-	if n > maxInt {
-		return int(maxInt)
+	if n < 0 {
+		return 0
+	}
+	if n > math.MaxInt {
+		return math.MaxInt
 	}
 	return int(n)
 }
