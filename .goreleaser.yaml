@@ -1,8 +1,8 @@
 # Release build: four static binaries (Linux and macOS, amd64 and arm64),
 # one tar.gz archive each, .deb and .rpm packages for Linux, an SPDX SBOM
 # for every archive and package, a SHA-256 checksum file covering all of
-# them, and a keyless cosign signature of the checksum file as a Sigstore
-# bundle.
+# them, a keyless cosign signature of the checksum file as a Sigstore
+# bundle, and a Homebrew cask.
 version: 2
 
 project_name: torremancer
@@ -69,6 +69,32 @@ sboms:
     artifacts: archive
   - id: packages
     artifacts: package
+
+# Homebrew cask for macOS and Linux, written to
+# dist/homebrew/Casks/torremancer.rb and not pushed by GoReleaser. The
+# release workflow's tap job pushes it to the repository below once the
+# release is published.
+homebrew_casks:
+  - name: torremancer
+    ids: [torremancer]
+    binaries: [torremancer]
+    description: Torrent search and download tool for the terminal
+    homepage: https://github.com/pswies/torremancer
+    url:
+      template: "https://github.com/pswies/torremancer/releases/download/{{ .Tag }}/{{ .ArtifactName }}"
+    skip_upload: true
+    repository:
+      owner: pswies
+      name: homebrew-tap
+      branch: main
+    # The binaries are not notarised by Apple, so macOS refuses to start
+    # the program while it carries the download mark.
+    hooks:
+      post:
+        install_steps: |
+          on_macos do
+            run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{ .StagedPath }}/torremancer"]
+          end
 
 checksum:
   name_template: checksums.txt

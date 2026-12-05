@@ -51,6 +51,12 @@ jobs:
         uses: actions/attest@1e69f48acb82d1966a394da916b4c1698aa569d6 # v4.2.2
         with:
           subject-checksums: dist/checksums.txt
+      - name: Keep the Homebrew cask for the tap job
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: homebrew-cask
+          path: dist/homebrew/Casks/torremancer.rb
+          if-no-files-found: error
       # The last step: with immutable releases, a published release cannot
       # be changed.
       - name: Publish the release
@@ -58,3 +64,43 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           TAG: ${{ github.ref_name }}
         run: gh release edit "$TAG" --draft=false --repo "$GITHUB_REPOSITORY"
+
+  # The cask's download links work only once the release is published. This
+  # job can be re-run on its own. A tag with a suffix, such as v1.0.0-rc.1,
+  # is a pre-release and leaves the tap unchanged.
+  homebrew-tap:
+    needs: release
+    if: ${{ !contains(github.ref_name, '-') }}
+    runs-on: ubuntu-latest
+    permissions: {}
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: homebrew-cask
+          path: cask
+      - name: Write the cask to pswies/homebrew-tap
+        env:
+          GH_TOKEN: ${{ secrets.HOMEBREW_TAP_TOKEN }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          set -euo pipefail
+          repo=pswies/homebrew-tap
+          file=Casks/torremancer.rb
+          # Updating an existing file needs its blob sha; a new file has none.
+          if sha=$(gh api "repos/$repo/contents/$file?ref=main" --jq .sha 2>err.txt); then
+            sha_arg=(-f "sha=$sha")
+          elif grep -q 'HTTP 404' err.txt; then
+            sha_arg=()
+          else
+            cat err.txt >&2
+            exit 1
+          fi
+          gh api --method PUT "repos/$repo/contents/$file" --silent \
+            -f branch=main \
+            -f "message=torremancer ${TAG#v}" \
+            -f "content=$(base64 -w0 cask/torremancer.rb)" \
+            -f 'committer[name]=Piotr Święs' \
+            -f 'committer[email]=10480513+pswies@users.noreply.github.com' \
+            -f 'author[name]=Piotr Święs' \
+            -f 'author[email]=10480513+pswies@users.noreply.github.com' \
+            "${sha_arg[@]}"

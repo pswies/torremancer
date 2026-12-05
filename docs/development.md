@@ -1,6 +1,6 @@
 # Developing torremancer
 
-This page describes how torremancer is built, how to test it, and how releases are made; the [README](../README.md) is the short introduction and explains [building from source](../README.md#d-build-from-source).
+This page describes how torremancer is built, how to test it, and how releases are made; the [README](../README.md) is the short introduction and explains [building from source](../README.md#e-build-from-source).
 
 ## How it is built
 
@@ -51,11 +51,15 @@ Releases are built by [GoReleaser](https://goreleaser.com) from `.goreleaser.yam
 4. writes a software bill of materials (SBOM) in the SPDX format for every archive and package, with [Syft](https://github.com/anchore/syft);
 5. writes `checksums.txt` with the SHA-256 checksum of every file;
 6. signs `checksums.txt` with [cosign](https://github.com/sigstore/cosign), keyless: the workflow's GitHub OIDC token gets a short-lived Sigstore certificate, and the signature, certificate and transparency log entry go into `checksums.txt.sigstore.json`;
-7. uploads all of them to a draft release, with a list of changes taken from the commit messages. Commits whose subject starts with `docs`, `test`, `chore`, `ci`, `build` or `style` are left out of that list. A tag with a suffix, such as `v1.0.0-rc.1`, makes it a pre-release. A draft is visible only to the maintainers;
-8. records a signed build provenance attestation for every file listed in `checksums.txt`, with [`actions/attest`](https://github.com/actions/attest). GitHub stores it with the repository;
-9. publishes the draft with `gh release edit --draft=false`. A release is marked as the latest one, and a pre-release keeps its mark.
+7. writes the Homebrew cask `dist/homebrew/Casks/torremancer.rb`, with the download address and SHA-256 checksum of each archive. It is not a release file, and GoReleaser does not push it anywhere;
+8. uploads the release files to a draft release, with a list of changes taken from the commit messages. Commits whose subject starts with `docs`, `test`, `chore`, `ci`, `build` or `style` are left out of that list. A tag with a suffix, such as `v1.0.0-rc.1`, makes it a pre-release. A draft is visible only to the maintainers;
+9. records a signed build provenance attestation for every file listed in `checksums.txt`, with [`actions/attest`](https://github.com/actions/attest). GitHub stores it with the repository;
+10. keeps the cask as a workflow artifact named `homebrew-cask`;
+11. publishes the draft with `gh release edit --draft=false`. A release is marked as the latest one, and a pre-release keeps its mark.
 
-The repository has GitHub's immutable releases turned on: once published, a release and its files cannot be changed. Publishing is therefore the last step. If an earlier step fails, the draft stays unpublished, and running the workflow again replaces it.
+The repository has GitHub's immutable releases turned on: once published, a release and its files cannot be changed. Publishing is therefore the last step of the `release` job. If an earlier step fails, the draft stays unpublished, and running the workflow again replaces it.
+
+A second job, `homebrew-tap`, runs after the `release` job succeeds. It writes the cask to `Casks/torremancer.rb` on the `main` branch of [pswies/homebrew-tap](https://github.com/pswies/homebrew-tap), with the commit message `torremancer <version>`. The cask's download addresses work only once the release is published, so this job comes last. It writes through the GitHub contents API with the repository secret `HOMEBREW_TAP_TOKEN`, a fine-grained token that can write only to the tap. The job skips pre-releases. If it fails, re-run only this job from the workflow run's page; the release itself is already complete.
 
 The file times inside the build come from the commit, so the same commit builds the same bytes.
 

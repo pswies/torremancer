@@ -13,16 +13,27 @@ You see the results from every site merged into one list and grouped by title. Y
 
 ## Install
 
-Pick one of four ways. Each gives you the same program; releases are on the [Releases page](https://github.com/pswies/torremancer/releases).
+Pick one of five ways. Each gives you the same program; releases are on the [Releases page](https://github.com/pswies/torremancer/releases).
 
 | Way | For | Updates |
 |---|---|---|
-| [A. Program archive](#a-program-archive-macos-and-linux) | macOS and Linux | Repeat the steps with the new version |
-| [B. Linux package](#b-linux-package-debian-ubuntu-fedora) | Debian, Ubuntu, Fedora | Install the new package over the old one |
-| [C. Go](#c-go-any-system-with-go) | Anyone with Go 1.26 or newer | Run the same command again |
-| [D. Build from source](#d-build-from-source) | Trying the latest code, or changing it | `git pull`, then build again |
+| [A. Homebrew](#a-homebrew-macos-and-linux) | macOS and Linux, with Homebrew | `brew upgrade torremancer` |
+| [B. Program archive](#b-program-archive-macos-and-linux) | macOS and Linux | Repeat the steps with the new version |
+| [C. Linux package](#c-linux-package-debian-ubuntu-fedora) | Debian, Ubuntu, Fedora | Install the new package over the old one |
+| [D. Go](#d-go-any-system-with-go) | Anyone with Go 1.26 or newer | Run the same command again |
+| [E. Build from source](#e-build-from-source) | Trying the latest code, or changing it | `git pull`, then build again |
 
-### A. Program archive (macOS and Linux)
+### A. Homebrew (macOS and Linux)
+
+With [Homebrew](https://brew.sh), one command installs the latest release:
+
+```sh
+brew install pswies/tap/torremancer
+```
+
+Homebrew downloads the same archive as in B and checks its checksum. To update, run `brew upgrade torremancer`.
+
+### B. Program archive (macOS and Linux)
 
 The first line looks up the latest release, and the shell works out your system and processor. To pick another release, set `VERSION` by hand instead, such as `VERSION=0.7.1`.
 
@@ -57,9 +68,9 @@ torremancer version
 
 If you downloaded the archive with a web browser on macOS, remove the download mark the system puts on it: `xattr -d com.apple.quarantine ~/.local/bin/torremancer`.
 
-### B. Linux package (Debian, Ubuntu, Fedora)
+### C. Linux package (Debian, Ubuntu, Fedora)
 
-The package puts the program in `/usr/bin`, and the package manager can remove it later. Download the package for your system and processor, then install it. As in A, you can set `VERSION` by hand to pick another release:
+The package puts the program in `/usr/bin`, and the package manager can remove it later. Download the package for your system and processor, then install it. As in B, you can set `VERSION` by hand to pick another release:
 
 ```sh
 VERSION=$(curl -fsSLI -o /dev/null -w '%{url_effective}' https://github.com/pswies/torremancer/releases/latest | sed 's|.*/v||')
@@ -74,7 +85,7 @@ curl -LO "$BASE/torremancer-${VERSION}-1.x86_64.rpm"
 sudo dnf install "./torremancer-${VERSION}-1.x86_64.rpm"
 ```
 
-### C. Go (any system with Go)
+### D. Go (any system with Go)
 
 With Go 1.26 or newer, build and install the latest release in one step. The program goes to `$(go env GOPATH)/bin`, usually `~/go/bin`, which must be on your `PATH`:
 
@@ -82,7 +93,7 @@ With Go 1.26 or newer, build and install the latest release in one step. The pro
 go install github.com/pswies/torremancer/cmd/torremancer@latest
 ```
 
-### D. Build from source
+### E. Build from source
 
 You need Go 1.26 or newer and `git`. Clone the repository and build:
 
