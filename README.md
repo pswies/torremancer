@@ -121,7 +121,7 @@ The [user guide](docs/guide.md#installing) lists every release file and explains
 - [User guide](docs/guide.md): the interface and its keys, commands and flags, the configuration file, how the best release is chosen, music, subtitles, the sites searched, translated titles, network binding, seeding, and where files are kept.
 - [Integrations](docs/integrations.md): the local HTTP API and the MCP server for language models.
 - [Development](docs/development.md): how torremancer is built, the development commands, and how releases are made.
-- [Contributing](CONTRIBUTING.md): how to report a bug, propose a change and send a pull request.
+- [Contributing](CONTRIBUTING.md): how to ask a question, report a bug, propose a change and send a pull request.
 
 ## Legal note
 

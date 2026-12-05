@@ -1,6 +1,10 @@
 # Contributing
 
-Thank you for helping with torremancer. This page says how to report a problem, propose a change and send a pull request.
+Thank you for helping with torremancer. This page says how to ask a question, report a problem, propose a change and send a pull request.
+
+## Asking a question
+
+Ask in [Discussions](https://github.com/pswies/torremancer/discussions), for example how to set something up or whether torremancer can do something. Issues are for bugs and feature proposals.
 
 ## Reporting a bug or proposing a feature
 
