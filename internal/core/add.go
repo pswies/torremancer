@@ -3,10 +3,13 @@ package core
 import (
 	"context"
 	"errors"
+	"fmt"
+	"log/slog"
 	"net/url"
 	"slices"
 	"strings"
 
+	"github.com/pswies/torremancer/internal/httpx"
 	"github.com/pswies/torremancer/internal/indexer"
 	"github.com/pswies/torremancer/internal/release"
 	"github.com/pswies/torremancer/internal/sanitize"
@@ -67,12 +70,17 @@ func NewAddRequest(query string, g release.Group, r release.Release) torrent.Add
 // AddRelease adds release r of group g, found by a search for query. The
 // link comes from the release's sources (see PickSource); when none has
 // one, each source with a details page is resolved in turn until one
-// gives a link.
-func AddRelease(ctx context.Context, res Resolver, eng Adder, query string, g release.Group, r release.Release) (torrent.ID, error) {
+// gives a link. When the engine cannot fetch or read the .torrent file of
+// that link (torrent.ErrTorrentFile), the release's other links are tried
+// in the order of sourceLinks, then a magnet built from the release's
+// info-hash when no source gives one. Each such fallback is a warning on
+// log; a nil log discards it. When every link fails, the error names the
+// failure of the first.
+func AddRelease(ctx context.Context, res Resolver, eng Adder, log *slog.Logger, query string, g release.Group, r release.Release) (torrent.ID, error) {
 	req := NewAddRequest(query, g, r)
 	sources := slices.Clone(r.Sources)
-	if !PickSource(&req, sources) {
-		resolved := false
+	links := sourceLinks(sources)
+	if len(links) == 0 {
 		var lastErr error
 		for i := range sources {
 			if sources[i].DetailsURL == "" {
@@ -83,50 +91,137 @@ func AddRelease(ctx context.Context, res Resolver, eng Adder, query string, g re
 				lastErr = err
 				continue
 			}
-			if PickSource(&req, []indexer.Result{got}) {
-				resolved = true
+			if links = sourceLinks([]indexer.Result{got}); len(links) > 0 {
 				break
 			}
 		}
-		if !resolved {
+		if len(links) == 0 {
 			if lastErr == nil {
 				lastErr = errors.New("no magnet link or torrent file found")
 			}
 			return "", lastErr
 		}
 	}
-	return eng.Add(ctx, req)
+	if req.InfoHash != "" && !slices.ContainsFunc(links, func(l link) bool { return l.kind == linkInfoHash }) {
+		links = append(links, link{kind: linkInfoHash, magnet: indexer.MagnetFromInfoHash(req.InfoHash, req.Name)})
+	}
+	if log == nil {
+		log = slog.New(slog.DiscardHandler)
+	}
+	return addFirst(ctx, eng, log, req, links)
+}
+
+// addFirst adds req with the first of links. When the .torrent file of a
+// link cannot be fetched or read, it moves on to the next link.
+func addFirst(ctx context.Context, eng Adder, log *slog.Logger, req torrent.AddRequest, links []link) (torrent.ID, error) {
+	var first error
+	for i, l := range links {
+		if i > 0 {
+			if err := ctx.Err(); err != nil {
+				if errors.Is(first, err) {
+					return "", first
+				}
+				return "", fmt.Errorf("%w; stopped: %w", first, err)
+			}
+		}
+		try := req
+		l.apply(&try)
+		id, err := eng.Add(ctx, try)
+		if err == nil {
+			return id, nil
+		}
+		unreadable := l.kind == linkTorrentFile && errors.Is(err, torrent.ErrTorrentFile)
+		if first == nil {
+			first = err
+		}
+		if !unreadable || i == len(links)-1 {
+			if i == 0 || unreadable {
+				return "", first
+			}
+			return "", fmt.Errorf("%w; the %s also failed: %w", first, l.kind, err)
+		}
+		log.Warn("torrent file unusable, trying another link",
+			"release", req.Name, "url", httpx.RedactURL(l.torrentURL), "err", err, "instead", links[i+1].kind.String())
+	}
+	return "", first
+}
+
+// linkKind names the kind of a link.
+type linkKind int
+
+const (
+	linkTorrentFile linkKind = iota
+	linkMagnet
+	linkInfoHash
+)
+
+func (k linkKind) String() string {
+	switch k {
+	case linkTorrentFile:
+		return "torrent file"
+	case linkMagnet:
+		return "magnet link"
+	default:
+		return "magnet link built from the info-hash"
+	}
+}
+
+// link is one way to start a download: a magnet link or the URL of a
+// .torrent file.
+type link struct {
+	kind       linkKind
+	magnet     string
+	torrentURL string
+}
+
+func (l link) apply(req *torrent.AddRequest) {
+	req.Magnet, req.TorrentURL = l.magnet, l.torrentURL
+}
+
+// sourceLinks lists the distinct links of sources, best first: magnets that
+// list trackers, then .torrent URLs, then other magnets, then magnets built
+// from bare info-hashes.
+func sourceLinks(sources []indexer.Result) []link {
+	var out []link
+	seen := make(map[string]bool)
+	add := func(l link, key string) {
+		if key == "" || seen[key] {
+			return
+		}
+		seen[key] = true
+		out = append(out, l)
+	}
+	for i := range sources {
+		if m := sources[i].Magnet; strings.Contains(m, "tr=") {
+			add(link{kind: linkMagnet, magnet: m}, m)
+		}
+	}
+	for i := range sources {
+		u := sources[i].TorrentURL
+		add(link{kind: linkTorrentFile, torrentURL: u}, u)
+	}
+	for i := range sources {
+		m := sources[i].Magnet
+		add(link{kind: linkMagnet, magnet: m}, m)
+	}
+	for i := range sources {
+		if h := sources[i].InfoHash; h != "" {
+			add(link{kind: linkInfoHash, magnet: indexer.MagnetFromInfoHash(h, sources[i].Title)}, "btih:"+strings.ToLower(h))
+		}
+	}
+	return out
 }
 
 // PickSource fills the link fields of req from the best of sources: a
 // magnet that lists trackers, then a .torrent URL, then any magnet, then a
 // bare info-hash. It reports whether one was found.
 func PickSource(req *torrent.AddRequest, sources []indexer.Result) bool {
-	for i := range sources {
-		if m := sources[i].Magnet; m != "" && strings.Contains(m, "tr=") {
-			req.Magnet = m
-			return true
-		}
+	links := sourceLinks(sources)
+	if len(links) == 0 {
+		return false
 	}
-	for i := range sources {
-		if u := sources[i].TorrentURL; u != "" {
-			req.TorrentURL = u
-			return true
-		}
-	}
-	for i := range sources {
-		if m := sources[i].Magnet; m != "" {
-			req.Magnet = m
-			return true
-		}
-	}
-	for i := range sources {
-		if h := sources[i].InfoHash; h != "" {
-			req.Magnet = indexer.MagnetFromInfoHash(h, sources[i].Title)
-			return true
-		}
-	}
-	return false
+	links[0].apply(req)
+	return true
 }
 
 // ParseID checks that s is an info-hash, 40 hexadecimal digits, and returns
@@ -159,7 +254,7 @@ func (s *Service) AddRelease(ctx context.Context, query string, g release.Group,
 	if r.InfoHash != "" && before[torrent.ID(r.InfoHash)] {
 		return "", &AlreadyPresentError{ID: torrent.ID(r.InfoHash)}
 	}
-	id, err := AddRelease(ctx, s.searcher, s.engine, query, g, r)
+	id, err := AddRelease(ctx, s.searcher, s.engine, s.log, query, g, r)
 	return s.added(id, err, before)
 }
 

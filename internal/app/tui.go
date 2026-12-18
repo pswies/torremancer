@@ -69,6 +69,7 @@ func runTUI(ctx context.Context, env *Env) error {
 		API:              apiStatus,
 		Report:           rt.report,
 		Kind:             cfg.Search.Kind,
+		Logger:           log,
 	})
 	prog := tea.NewProgram(model, tea.WithContext(ctx))
 

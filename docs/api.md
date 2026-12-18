@@ -349,7 +349,7 @@ curl -s -H "$AUTH" $TA/downloads
 
 ### `POST /downloads`
 
-Adds one download. The body has exactly one of `id` (a release id from a search in the last 30 minutes, by the API or the interface), `magnet` or `torrent_url`. The same files are selected as when you pick a release in the interface: the videos and subtitles of a film or series, only the episode asked for from a season pack. It answers `201` with the download, or `409` with the existing id when it is already in the list.
+Adds one download. The body has exactly one of `id` (a release id from a search in the last 30 minutes, by the API or the interface), `magnet` or `torrent_url`. The same files are selected as when you pick a release in the interface: the videos and subtitles of a film or series, only the episode asked for from a season pack. It answers `201` with the download, or `409` with the existing id when it is already in the list. For an `id`, when a site's torrent file cannot be fetched or read, torremancer starts the download from the release's other links or its info-hash instead.
 
 `torrent_url` is the `http` or `https` address of a `.torrent` file, which torremancer fetches. It must lead to a public internet address, also after redirects; one that leads to this computer or your local network gets `400` with the code `private_address` unless `api.allow_private_torrent_urls` is on (see [How it is protected](#how-it-is-protected)).
 
