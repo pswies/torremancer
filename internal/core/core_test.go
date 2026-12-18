@@ -324,17 +324,17 @@ func TestAddReleaseResolvesDetailsPages(t *testing.T) {
 	f := newFixture(t, nil)
 	f.searcher.resolved = indexer.Result{TorrentURL: "https://example.org/x.torrent"}
 	r := release.Release{Title: "Sintel", Sources: []indexer.Result{{IndexerID: "kat", DetailsURL: "https://example.org/d"}}}
-	if _, err := AddRelease(t.Context(), f.searcher, f.engine, "sintel", release.Group{}, r); err != nil {
+	if _, err := AddRelease(t.Context(), f.searcher, f.engine, nil, "sintel", release.Group{}, r); err != nil {
 		t.Fatal(err)
 	}
 	if f.engine.added[0].TorrentURL != "https://example.org/x.torrent" || f.engine.added[0].CallerURL {
 		t.Errorf("added %+v", f.engine.added[0])
 	}
 	f.searcher.resolveE = errors.New("detail page gone")
-	if _, err := AddRelease(t.Context(), f.searcher, f.engine, "sintel", release.Group{}, r); err == nil || !strings.Contains(err.Error(), "detail page gone") {
+	if _, err := AddRelease(t.Context(), f.searcher, f.engine, nil, "sintel", release.Group{}, r); err == nil || !strings.Contains(err.Error(), "detail page gone") {
 		t.Errorf("err = %v", err)
 	}
-	if _, err := AddRelease(t.Context(), f.searcher, f.engine, "sintel", release.Group{}, release.Release{}); err == nil {
+	if _, err := AddRelease(t.Context(), f.searcher, f.engine, nil, "sintel", release.Group{}, release.Release{}); err == nil {
 		t.Error("a release without any link was added")
 	}
 }

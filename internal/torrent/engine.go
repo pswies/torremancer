@@ -46,6 +46,9 @@ var (
 	ErrNoMetadata = errors.New("metadata not known yet")
 	ErrClosed     = errors.New("engine closed")
 	ErrNotLoaded  = errors.New("download is not running")
+	// ErrTorrentFile marks a .torrent file that Add could not fetch or
+	// read. The error that carries it also wraps the cause.
+	ErrTorrentFile = errors.New("torrent file unusable")
 )
 
 //go:embed default_trackers.txt
@@ -770,18 +773,18 @@ func (m *Manager) Add(ctx context.Context, req AddRequest) (ID, error) {
 		}
 		resp, err := client.Get(ctx, req.TorrentURL, httpx.WithMaxBody(httpx.TorrentMaxBody))
 		if err != nil {
-			return "", fmt.Errorf("fetching torrent file: %w", err)
+			return "", &torrentFileError{msg: "fetching torrent file", err: err}
 		}
 		mi, err = metainfo.Load(bytes.NewReader(resp.Body))
 		if err != nil {
-			return "", fmt.Errorf("reading torrent file: %w", err)
+			return "", &torrentFileError{msg: unreadableTorrentFile, err: err}
 		}
 		parsed, err := mi.UnmarshalInfo()
 		if err != nil {
-			return "", fmt.Errorf("reading torrent file: %w", err)
+			return "", &torrentFileError{msg: unreadableTorrentFile, err: err}
 		}
 		if !parsed.HasV1() {
-			return "", errors.New("torrent file has no BitTorrent v1 info")
+			return "", &torrentFileError{msg: "the site sent a torrent file without BitTorrent v1 info"}
 		}
 		info = &parsed
 		ih = mi.HashInfoBytes()
@@ -797,6 +800,29 @@ func (m *Manager) Add(ctx context.Context, req AddRequest) (ID, error) {
 		return nil
 	})
 	return id, err
+}
+
+const unreadableTorrentFile = "the site sent an incomplete or unreadable torrent file"
+
+// torrentFileError is a failure to fetch or read a .torrent file. It
+// matches ErrTorrentFile and its cause, when it has one.
+type torrentFileError struct {
+	msg string
+	err error
+}
+
+func (e *torrentFileError) Error() string {
+	if e.err == nil {
+		return e.msg
+	}
+	return e.msg + ": " + e.err.Error()
+}
+
+func (e *torrentFileError) Unwrap() []error {
+	if e.err == nil {
+		return []error{ErrTorrentFile}
+	}
+	return []error{ErrTorrentFile, e.err}
 }
 
 func (m *Manager) existing(ih metainfo.Hash) (ID, bool) {

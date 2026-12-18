@@ -236,6 +236,17 @@ func redact(u *url.URL) string {
 	return cp.String()
 }
 
+// RedactURL is raw without query string, user info and fragment, as error
+// messages of the Client show it. An address that does not parse gives
+// "[unparsable URL]".
+func RedactURL(raw string) string {
+	u, err := url.Parse(raw)
+	if err != nil {
+		return "[unparsable URL]"
+	}
+	return redact(u)
+}
+
 func (c *Client) attempt(req *http.Request, maxBody int64) (*Response, error) {
 	ctx, cancel := context.WithTimeout(req.Context(), c.timeout)
 	defer cancel()

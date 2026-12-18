@@ -4,6 +4,7 @@ package tui
 
 import (
 	"context"
+	"log/slog"
 	"os/exec"
 	"runtime"
 	"strings"
@@ -96,6 +97,8 @@ type Options struct {
 	// Kind is the search kind at start; empty means config.SearchAll.
 	// Ctrl+T changes it for the rest of the run.
 	Kind config.SearchKind
+	// Logger receives the warnings of adding downloads; nil discards them.
+	Logger *slog.Logger
 }
 
 // APIStatus is the state of the local HTTP API.

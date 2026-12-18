@@ -225,11 +225,11 @@ func (m *Model) startDownload(g release.Group, r release.Release) tea.Cmd {
 			return nil
 		}
 	}
-	searcher, engine, query := m.opts.Searcher, m.opts.Engine, m.search.query
+	searcher, engine, log, query := m.opts.Searcher, m.opts.Engine, m.opts.Logger, m.search.query
 	name := clean(r.Title)
 	m.setNotice("Adding "+name+"…", false)
 	return func() tea.Msg {
-		id, err := core.AddRelease(context.Background(), searcher, engine, query, g, r)
+		id, err := core.AddRelease(context.Background(), searcher, engine, log, query, g, r)
 		return actionMsg{kind: actAdd, id: id, name: name, err: err}
 	}
 }
