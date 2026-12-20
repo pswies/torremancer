@@ -10,7 +10,7 @@ require (
 	charm.land/lipgloss/v2 v2.1.1
 	github.com/PuerkitoBio/goquery v1.14.0
 	github.com/anacrolix/dht/v2 v2.25.0
-	github.com/anacrolix/torrent v1.64.0
+	github.com/anacrolix/torrent v1.66.2
 	github.com/autobrr/rls v0.11.0
 	github.com/charmbracelet/x/ansi v0.12.1
 	github.com/modelcontextprotocol/go-sdk v1.9.1
